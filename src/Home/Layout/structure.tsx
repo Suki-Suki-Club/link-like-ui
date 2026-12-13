@@ -53,11 +53,15 @@ export function LayoutScenery({
 }
 
 export interface LayoutCustomBackgroundProps {
+	poster?: string;
+	preload?: "auto" | "metadata" | "none";
 	src: string;
 	type: "image" | "video";
 }
 
 export function LayoutCustomBackground({
+	poster,
+	preload = "auto",
 	src,
 	type,
 }: LayoutCustomBackgroundProps) {
@@ -69,7 +73,8 @@ export function LayoutCustomBackground({
 					loop
 					muted
 					playsInline
-					preload="none"
+					poster={poster}
+					preload={preload}
 					className="h-full w-full object-cover"
 					src={src}
 				/>

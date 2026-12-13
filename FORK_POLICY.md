@@ -126,6 +126,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `00b6725`     | `fix/font-assets-extralight`        | Copy `Poppins-ExtraLight.ttf` to `dist/assets/fonts/`            | Permanent |
 | `c214f44`     | `feat/blooming-menu-auto-close-and-back-override` | Auto-close menu on tile select; add `onBack` prop on `Layout` for parent-controlled back (browser back, etc.) | Permanent |
 | _pending_     | `feat/blooming-home-button-closes-menu` | Dock home button auto-closes menu before invoking `homeAction.onClick` | Permanent |
+| _pending_     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
