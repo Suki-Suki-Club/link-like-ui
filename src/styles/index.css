@@ -146,7 +146,10 @@
 			var(--color-ll-white) 36%,
 			transparent
 		);
-		backdrop-filter: blur(var(--blur-3xl));
+		/* 64px (blur-3xl) over a moving video background is expensive to
+		   composite; 24px keeps the frosted look at a fraction of the cost.
+		   Consumers can tune it via --ll-glass-blur. */
+		backdrop-filter: blur(var(--ll-glass-blur, 1.5rem));
 	}
 
 	.ll-shadow-float {
