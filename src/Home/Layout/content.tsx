@@ -193,12 +193,22 @@ function HomeLayout({
 	} as CSSProperties;
 
 	useEffect(() => {
-		const timerId = globalThis.setInterval(() => {
-			setClock(formatLocalClock(new Date()));
-		}, 1000);
+		// The clock only shows hours and minutes, so wake up on minute
+		// boundaries instead of re-rendering the whole home every second.
+		let timerId: ReturnType<typeof globalThis.setTimeout>;
+		const scheduleNextMinute = () => {
+			const now = new Date();
+			const msUntilNextMinute =
+				60_000 - (now.getSeconds() * 1000 + now.getMilliseconds()) + 50;
+			timerId = globalThis.setTimeout(() => {
+				setClock(formatLocalClock(new Date()));
+				scheduleNextMinute();
+			}, msUntilNextMinute);
+		};
+		scheduleNextMinute();
 
 		return () => {
-			globalThis.clearInterval(timerId);
+			globalThis.clearTimeout(timerId);
 		};
 	}, []);
 
