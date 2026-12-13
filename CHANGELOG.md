@@ -1,5 +1,15 @@
 # @suki-suki-club/link-like-ui
 
+## 0.5.1
+
+### Patch Changes
+
+- [#13](https://github.com/Suki-Suki-Club/link-like-ui/pull/13) [`4ea65b3`](https://github.com/Suki-Suki-Club/link-like-ui/commit/4ea65b3a551b9755307c7ff5dcf25cd586801587) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Reduce home screen rendering cost over video wallpapers: the clock now updates on minute boundaries instead of re-rendering the whole home every second, and the glass surface backdrop blur drops from 64px to 24px (tunable via the `--ll-glass-blur` CSS variable).
+
+- [#14](https://github.com/Suki-Suki-Club/link-like-ui/pull/14) [`770b8bd`](https://github.com/Suki-Suki-Club/link-like-ui/commit/770b8bdf6c90461e15cb8cfa6317948cf57b72f6) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Emit the stylesheet at `dist/styles.css` (still exported as `@suki-suki-club/link-like-ui/styles.css`) with font URLs rewritten to `./assets/fonts/...`, so bundlers that mishandle parent-directory `url()` references no longer produce doubled `assets/assets/` font paths when vendoring the package.
+
+- [#12](https://github.com/Suki-Suki-Club/link-like-ui/pull/12) [`991672e`](https://github.com/Suki-Suki-Club/link-like-ui/commit/991672e146b0687d580f9ee35293b5e2447a8550) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add `poster` and `preload` props to the home layout custom video background. `preload` now defaults to `"auto"` instead of being fixed to `"none"`, so consumers no longer need an app-side effect to show a poster frame while the wallpaper video loads.
+
 ## 0.5.0
 
 ### Minor Changes
