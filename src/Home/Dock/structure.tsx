@@ -24,7 +24,7 @@ export function LayoutDockSurface({
 	return (
 		<div
 			className={cn(
-				"ll-shadow-float grid grid-cols-3 overflow-hidden rounded-t-[1.15rem] border border-b-0 border-ll-white/78 bg-ll-white",
+				"ll-shadow-float grid grid-cols-3 overflow-hidden rounded-t-[0.9rem] border border-b-0 border-ll-white/78 bg-ll-white",
 				className,
 			)}
 			{...props}
@@ -54,7 +54,7 @@ export function LayoutDockDivider({
 	return (
 		<span
 			className={cn(
-				"pointer-events-none absolute top-1/2 right-0 h-[56%] w-px -translate-y-1/2 bg-ll-disabled/28",
+				"pointer-events-none absolute top-1/2 right-0 h-[68%] w-px -translate-y-1/2 bg-ll-disabled/28",
 				className,
 			)}
 			{...props}

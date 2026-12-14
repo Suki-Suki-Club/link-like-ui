@@ -103,7 +103,7 @@ export function StageMenuTick({
 		<span
 			aria-hidden="true"
 			className={cn(
-				"absolute top-1/2 right-4 z-10 h-[62%] w-[2.5px] -translate-y-1/2 rotate-[17deg] rounded-full bg-ll-true-white/90",
+				"absolute top-1/2 right-4 z-10 h-[62%] w-[2.5px] -translate-y-1/2 rotate-17 rounded-full bg-ll-true-white/90",
 				className,
 			)}
 			{...props}

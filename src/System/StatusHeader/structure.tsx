@@ -66,7 +66,7 @@ export function StatusHeaderPill({
 	return (
 		<StatusHeaderButtonBase
 			className={cn(
-				"ll-interactive-filter mt-3 flex h-10 min-w-0 flex-1 cursor-pointer items-stretch overflow-hidden rounded-[0.7rem] border border-ll-disabled/30 bg-ll-white text-left shadow-[0_1px_5px_color-mix(in_srgb,var(--color-ll-gray)_10%,transparent)] focus-visible:outline-3 focus-visible:outline-ll-label",
+				"ll-interactive-filter mt-3 flex h-9 min-w-0 flex-1 cursor-pointer items-stretch overflow-hidden rounded-[0.7rem] border border-ll-disabled/30 bg-ll-white text-left shadow-[0_1px_5px_color-mix(in_srgb,var(--color-ll-gray)_10%,transparent)] focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}
@@ -126,7 +126,7 @@ export function StatusHeaderFieldValue({
 	return (
 		<span
 			className={cn(
-				"mt-0.5 truncate text-[0.98rem] leading-none font-normal text-ll-gray tabular-nums",
+				"mt-0.5 truncate text-[1.08rem] leading-none font-normal text-ll-gray tabular-nums",
 				className,
 			)}
 			{...props}
@@ -154,7 +154,7 @@ export function StatusHeaderCurrency({
 	return (
 		<span
 			className={cn(
-				"flex items-center gap-1 text-[1rem] leading-none font-normal tabular-nums",
+				"flex items-center gap-1 text-[1.08rem] leading-none font-normal tabular-nums",
 				className,
 			)}
 			{...props}

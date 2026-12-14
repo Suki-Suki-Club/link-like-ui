@@ -6,7 +6,7 @@ import { IdolCardBase } from "./primitives";
 export type IdolCardRarity = "r" | "sr" | "ur" | "br" | "dr";
 
 const idolCardFrameVariants = tv({
-	base: "ll-font-ja relative block aspect-[5/7] w-full overflow-hidden rounded-[0.55rem] p-[3px] text-left shadow-[0_3px_10px_color-mix(in_srgb,var(--color-ll-gray)_28%,transparent)]",
+	base: "ll-font-ja relative block aspect-5/7 w-full overflow-hidden rounded-[0.55rem] p-[3px] text-left shadow-[0_3px_10px_color-mix(in_srgb,var(--color-ll-gray)_28%,transparent)]",
 	variants: {
 		rarity: {
 			r: "bg-linear-to-b from-ll-disabled to-ll-badge-gray",

@@ -19,7 +19,7 @@ export function ChannelTabBarRoot({
 }
 
 const channelTabVariants = tv({
-	base: "ll-interactive-filter relative flex w-16 shrink-0 cursor-pointer flex-col items-center justify-center gap-0.5 px-1 pt-1.5 pb-1 text-[0.58rem] leading-none font-semibold tracking-[0.06em] focus-visible:outline-3 focus-visible:outline-ll-label",
+	base: "ll-interactive-filter relative flex w-14 shrink-0 cursor-pointer flex-col items-center justify-center gap-0.5 px-1 pt-1.5 pb-1 text-[0.58rem] leading-none font-semibold tracking-[0.06em] focus-visible:outline-3 focus-visible:outline-ll-label",
 	variants: {
 		active: {
 			true: "text-ll-label after:absolute after:right-0 after:bottom-0 after:left-0 after:h-[2.5px] after:bg-linear-to-r after:from-ll-system-left after:to-ll-system-right",
@@ -68,7 +68,7 @@ export function ChannelAvatarButton({
 	return (
 		<ChannelTabBarButtonBase
 			className={cn(
-				"ll-interactive-filter relative grid h-11 w-11 shrink-0 cursor-pointer place-items-center self-center rounded-full p-0 focus-visible:outline-3 focus-visible:outline-ll-label",
+				"ll-interactive-filter relative grid h-11 w-12 shrink-0 cursor-pointer place-items-center self-center rounded-full p-0 focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}
@@ -84,7 +84,7 @@ export function ChannelNotificationDot({
 		<span
 			aria-hidden="true"
 			className={cn(
-				"absolute top-0.5 right-0.5 z-10 h-2.5 w-2.5 rounded-full bg-ll-badge-red ring-2 ring-ll-white",
+				"absolute top-1 right-0 z-10 h-1.5 w-1.5 rounded-full bg-ll-notification ring-2 ring-ll-white",
 				className,
 			)}
 			{...props}
@@ -99,7 +99,7 @@ export function ChannelListButton({
 	return (
 		<ChannelTabBarButtonBase
 			className={cn(
-				"ll-interactive-filter grid h-11 w-11 shrink-0 cursor-pointer place-items-center self-center rounded-full bg-ll-tab-gray px-1 text-center text-[0.52rem] leading-[1.15] font-semibold tracking-[0.04em] text-ll-gray focus-visible:outline-3 focus-visible:outline-ll-label",
+				"ll-interactive-filter grid h-9 w-9 shrink-0 cursor-pointer place-items-center self-center rounded-full bg-ll-tab-gray px-1 text-center text-[0.45rem] leading-[1.15] font-semibold tracking-[0.04em] text-ll-gray focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}
