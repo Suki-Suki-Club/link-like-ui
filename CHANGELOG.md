@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.13.0
+
+### Minor Changes
+
+- [#45](https://github.com/Suki-Suki-Club/link-like-ui/pull/45) [`4866946`](https://github.com/Suki-Suki-Club/link-like-ui/commit/4866946d377161a7b72fb8b12b28951fa48aa279) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add `System/QuantityStepper` (jump-to-min/max chevrons, minus/plus round buttons, gray value box) and `System/CostBubble` (blue-outlined cost bubble with tail and pink accent value), traced and measured from the reference skip-dialog frame.
+
 ## 0.12.0
 
 ### Minor Changes
