@@ -128,7 +128,7 @@ export function ListActionButton({
 	return (
 		<button
 			type={type ?? "button"}
-			className={cn(listLabelVariants({ tone }), className)}
+			className={cn(listLabelVariants({ tone }), "cursor-pointer", className)}
 			{...props}
 		/>
 	);
