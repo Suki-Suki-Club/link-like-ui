@@ -75,6 +75,8 @@
 	--color-ll-stage-learning: #68c8ee;
 	--color-ll-stage-dream: #74c577;
 	--color-ll-stage-grand-prix: #6097ed;
+	--color-ll-card-frame: #3a3230;
+	--color-ll-slot-empty: #8f8f8f;
 }
 
 @media not all and (min-width: 40rem) {
