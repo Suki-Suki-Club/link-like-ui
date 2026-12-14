@@ -1,5 +1,13 @@
 # @suki-suki-club/link-like-ui
 
+## 0.7.0
+
+### Minor Changes
+
+- [#22](https://github.com/Suki-Suki-Club/link-like-ui/pull/22) [`31205da`](https://github.com/Suki-Suki-Club/link-like-ui/commit/31205da44a7e7af96633e8b01c453262cc4b3544) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add ListRowCard (present-box style row with circular icon, title, description, meta pill, and action button) and a `new` Badge variant in the measured notification red.
+
+- [#24](https://github.com/Suki-Suki-Club/link-like-ui/pull/24) [`02d1619`](https://github.com/Suki-Suki-Club/link-like-ui/commit/02d16192bf3e67b807c616ea67142308948de5c7) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add StatPill and MeterPill traced from the stage header stat pills, with playground catalog entry.
+
 ## 0.6.0
 
 ### Minor Changes
