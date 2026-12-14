@@ -136,6 +136,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | _pending_     | `feat/blooming-stat-pill` | Add StatPill/MeterPill from stage header | Permanent |
 | _pending_     | `feat/blooming-status-announcement` | StatusHeader announcement variant; export LayoutRoundButton | Permanent |
 | _pending_     | `feat/blooming-idol-card-formation` | Add IdolCardFormation formation-screen member panel (chibi, name plate, MAIN/SIDE slots) | Permanent |
+| _pending_     | `feat/blooming-list-exchange-row` | Add ListExchangeRowCard (select-ticket exchange row) | Permanent |
 | `e864609`     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)

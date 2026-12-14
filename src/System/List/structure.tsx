@@ -239,3 +239,80 @@ export function ListRowMetaPill({
 		/>
 	);
 }
+
+export function ListExchangeThumbnail({
+	className,
+	...props
+}: HTMLAttributes<HTMLDivElement>) {
+	return (
+		<div
+			className={cn(
+				"relative aspect-5/7 w-[4.4rem] shrink-0 overflow-hidden rounded-[0.35rem] border-2 border-ll-card-frame bg-ll-modal-content-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListExchangeTitle({
+	className,
+	...props
+}: HTMLAttributes<HTMLHeadingElement>) {
+	return (
+		<h3
+			className={cn(
+				"ll-font-ja truncate text-[0.95rem] leading-tight font-semibold text-ll-label",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListExchangeMeta({
+	className,
+	...props
+}: HTMLAttributes<HTMLParagraphElement>) {
+	return (
+		<p
+			className={cn(
+				"ll-font-ja mt-1 flex items-center gap-1.5 text-[0.78rem] leading-none text-ll-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListExchangeStatusPill({
+	className,
+	...props
+}: HTMLAttributes<HTMLSpanElement>) {
+	return (
+		<span
+			className={cn(
+				"ll-font-ja inline-flex items-center rounded-full bg-ll-notification px-2 py-0.5 text-[0.62rem] leading-none font-bold text-ll-true-white",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListExchangeButton({
+	className,
+	type,
+	...props
+}: ButtonHTMLAttributes<HTMLButtonElement>) {
+	return (
+		<button
+			type={type ?? "button"}
+			className={cn(
+				"ll-font-ja ll-bg-system-gradient ll-interactive-filter inline-flex min-w-[4.6rem] cursor-pointer items-center justify-center rounded-[0.55rem] px-3 py-2 text-[0.82rem] leading-none font-bold text-ll-true-white",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
