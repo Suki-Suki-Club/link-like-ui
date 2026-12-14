@@ -6,14 +6,22 @@ import {
 	StreamCardButtonBase,
 } from "./primitives";
 
+export type SectionHeadingSize = "default" | "small";
+
 export function SectionHeadingRoot({
 	className,
+	size = "default",
 	...props
-}: ComponentPropsWithoutRef<typeof SectionHeadingBase>) {
+}: ComponentPropsWithoutRef<typeof SectionHeadingBase> & {
+	size?: SectionHeadingSize;
+}) {
 	return (
 		<SectionHeadingBase
 			className={cn(
-				"ll-font-ja flex w-full items-baseline justify-between gap-3 bg-ll-white px-3.5 pt-4 pb-2.5 text-ll-gray",
+				"ll-font-ja flex w-full items-baseline justify-between gap-3 text-ll-gray",
+				// Small headings sit directly on the page surface in the
+				// consumer, so no band background or inset padding.
+				size === "small" ? "" : "bg-ll-white px-3.5 pt-4 pb-2.5",
 				className,
 			)}
 			{...props}
@@ -23,12 +31,19 @@ export function SectionHeadingRoot({
 
 export function SectionHeadingTitle({
 	className,
+	size = "default",
 	...props
-}: ComponentPropsWithoutRef<"h2">) {
+}: ComponentPropsWithoutRef<"h2"> & { size?: SectionHeadingSize }) {
 	return (
 		<h2
 			className={cn(
-				"flex items-center gap-1.5 text-[1.3rem] leading-none font-semibold tracking-[0.01em]",
+				"flex items-center leading-none tracking-[0.01em]",
+				// Default is the measured Connect heading (measurements §3).
+				// "small" is a consumer-driven extension matching the
+				// consumer's current small headings, not a traced original.
+				size === "small"
+					? "gap-2 text-sm font-bold"
+					: "gap-1.5 text-[1.3rem] font-semibold",
 				className,
 			)}
 			{...props}
@@ -71,6 +86,46 @@ export function StreamCardThumbnail({
 		<StreamCardButtonBase
 			className={cn(
 				"ll-interactive-filter relative block aspect-video w-full cursor-pointer overflow-hidden bg-ll-modal-content-gray p-0 focus-visible:outline-3 focus-visible:outline-ll-label",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/**
+ * Non-interactive thumbnail frame with the same 16:9 geometry as
+ * StreamCardThumbnail, for cards whose thumbnail is not a button
+ * (consumer-driven extension; the traced Connect thumbnail is tappable).
+ */
+export function StreamCardThumbnailStatic({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"relative block aspect-video w-full overflow-hidden bg-ll-modal-content-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/**
+ * Date chip overlaid on the thumbnail. Consumer-driven extension using
+ * the measured glass surface token (white 28% + blur, measurements §2/§10)
+ * at the consumer's current chip geometry.
+ */
+export function StreamCardDateChip({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			className={cn(
+				"ll-glass-surface absolute bottom-2.5 left-3 rounded-full px-2.5 py-1 text-xs font-bold text-ll-gray",
 				className,
 			)}
 			{...props}

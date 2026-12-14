@@ -1,3 +1,5 @@
+import { Badge } from "../../../../src/System/Badge";
+import { ListActionButton } from "../../../../src/System/List";
 import {
 	SectionHeading,
 	StreamCard,
@@ -33,6 +35,30 @@ export function StreamCardCatalog() {
 						thumbnailAlt=""
 						thumbnailSrc={thumbnail("#65defc", "#938aff")}
 						title="Next sample stream title"
+					/>
+				</div>
+			</VariantBlock>
+			<VariantBlock
+				label="Non-button thumbnail + date chip + small heading (consumer extension)"
+				code={`<SectionHeading size="small" title="Sample section" badge={<Badge>3</Badge>} />\n<StreamCard\n  interactive={false}\n  dateLabel="12/20 19:00 - 20:00"\n  thumbnailSrc={src}\n  thumbnailAlt=""\n  title="Sample schedule title"\n  titleAction={<ListActionButton>Delete</ListActionButton>}\n/>`}
+			>
+				<div className="grid w-97.5 max-w-full gap-2 border border-ll-disabled/30 bg-ll-white p-3">
+					<SectionHeading
+						size="small"
+						title="Sample section"
+						badge={<Badge>3 items</Badge>}
+					/>
+					<StreamCard
+						interactive={false}
+						dateLabel="12/20 19:00 - 20:00"
+						thumbnailAlt=""
+						thumbnailSrc={thumbnail("#74c577", "#65defc")}
+						title="Sample schedule title"
+						titleAction={
+							<ListActionButton className="mt-1 shrink-0">
+								Delete
+							</ListActionButton>
+						}
 					/>
 				</div>
 			</VariantBlock>

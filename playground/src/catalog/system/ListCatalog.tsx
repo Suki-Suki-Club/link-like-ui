@@ -9,6 +9,7 @@ import {
 	ListRoot,
 	ListRowCard,
 } from "../../../../src/System/List";
+import { Checkbox } from "../../../../src/System/Checkbox";
 import { CatalogPage } from "../kit/CatalogPage";
 import { VariantBlock } from "../kit/VariantBlock";
 
@@ -99,6 +100,33 @@ export function ListCatalog() {
 							}
 							meta="No expiry"
 							title="Sample crystal"
+						/>
+					</ListItems>
+				</div>
+			</VariantBlock>
+
+			<VariantBlock
+				label="Row card with secondary action + leading checkbox (consumer extension)"
+				code={`<ListRowCard\n  leading={<Checkbox checked={done} onCheckedChange={setDone} />}\n  title="Sample task"\n  secondaryActionLabel="Delete"\n/>`}
+			>
+				<div className="w-97.5 max-w-full bg-ll-page-bg p-3">
+					<ListItems>
+						<ListRowCard
+							actionLabel="Open"
+							description="Sample row with two actions."
+							secondaryActionLabel="Delete"
+							title="Sample link item"
+						/>
+						<ListRowCard
+							leading={
+								<Checkbox
+									aria-label="Sample task done"
+									checked
+									onCheckedChange={() => undefined}
+								/>
+							}
+							secondaryActionLabel="Delete"
+							title="Sample task title"
 						/>
 					</ListItems>
 				</div>

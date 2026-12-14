@@ -2,16 +2,23 @@ import type { MouseEventHandler, ReactNode } from "react";
 import {
 	SectionHeadingMeta,
 	SectionHeadingRoot,
+	type SectionHeadingSize,
 	SectionHeadingTitle,
+	StreamCardDateChip,
 	StreamCardLiveBadge,
 	StreamCardRoot,
 	StreamCardThumbnail,
+	StreamCardThumbnailStatic,
 	StreamCardTitle,
 } from "./structure";
 
 export interface SectionHeadingProps {
+	/** Optional node after the title, e.g. a count Badge. */
+	badge?: ReactNode;
 	className?: string;
 	meta?: string;
+	/** "small" is a consumer-driven extension; default is measured. */
+	size?: SectionHeadingSize;
 	title: string;
 }
 
@@ -33,15 +40,18 @@ function BroadcastGlyph() {
 }
 
 export function SectionHeading({
+	badge,
 	className,
 	meta,
+	size = "default",
 	title,
 }: SectionHeadingProps) {
 	return (
-		<SectionHeadingRoot {...(className ? { className } : {})}>
-			<SectionHeadingTitle>
-				<BroadcastGlyph />
+		<SectionHeadingRoot size={size} {...(className ? { className } : {})}>
+			<SectionHeadingTitle size={size}>
+				{size === "small" ? null : <BroadcastGlyph />}
 				{title}
+				{badge}
 			</SectionHeadingTitle>
 			{meta ? <SectionHeadingMeta>{meta}</SectionHeadingMeta> : null}
 		</SectionHeadingRoot>
@@ -52,43 +62,74 @@ export interface StreamCardProps {
 	badgeLabel?: string;
 	children?: ReactNode;
 	className?: string;
+	/** Date chip overlaid on the thumbnail (consumer-driven extension). */
+	dateLabel?: string;
+	/**
+	 * When false, the thumbnail renders as a plain frame instead of a
+	 * button. Defaults to true, matching the traced Connect card.
+	 */
+	interactive?: boolean;
 	live?: boolean;
 	onClick?: MouseEventHandler<HTMLButtonElement>;
 	thumbnailAlt: string;
 	thumbnailSrc: string;
 	title: string;
+	/** Optional action rendered beside the title (e.g. a delete button). */
+	titleAction?: ReactNode;
 }
 
 export function StreamCard({
 	badgeLabel = "LIVE",
 	children,
 	className,
+	dateLabel,
+	interactive = true,
 	live = false,
 	onClick,
 	thumbnailAlt,
 	thumbnailSrc,
 	title,
+	titleAction,
 }: StreamCardProps) {
+	const thumbnailContent = (
+		<>
+			<img
+				alt={thumbnailAlt}
+				className="block h-full w-full object-cover"
+				src={thumbnailSrc}
+			/>
+			{live ? (
+				<StreamCardLiveBadge>
+					<span
+						aria-hidden="true"
+						className="h-1.5 w-1.5 rounded-full bg-ll-white"
+					/>
+					{badgeLabel}
+				</StreamCardLiveBadge>
+			) : null}
+			{dateLabel ? <StreamCardDateChip>{dateLabel}</StreamCardDateChip> : null}
+			{children}
+		</>
+	);
 	return (
 		<StreamCardRoot {...(className ? { className } : {})}>
-			<StreamCardThumbnail aria-label={title} onClick={onClick}>
-				<img
-					alt={thumbnailAlt}
-					className="block h-full w-full object-cover"
-					src={thumbnailSrc}
-				/>
-				{live ? (
-					<StreamCardLiveBadge>
-						<span
-							aria-hidden="true"
-							className="h-1.5 w-1.5 rounded-full bg-ll-white"
-						/>
-						{badgeLabel}
-					</StreamCardLiveBadge>
-				) : null}
-				{children}
-			</StreamCardThumbnail>
-			<StreamCardTitle>{title}</StreamCardTitle>
+			{interactive ? (
+				<StreamCardThumbnail aria-label={title} onClick={onClick}>
+					{thumbnailContent}
+				</StreamCardThumbnail>
+			) : (
+				<StreamCardThumbnailStatic>
+					{thumbnailContent}
+				</StreamCardThumbnailStatic>
+			)}
+			{titleAction ? (
+				<div className="flex items-start gap-1 pr-2">
+					<StreamCardTitle className="min-w-0 flex-1">{title}</StreamCardTitle>
+					{titleAction}
+				</div>
+			) : (
+				<StreamCardTitle>{title}</StreamCardTitle>
+			)}
 		</StreamCardRoot>
 	);
 }
