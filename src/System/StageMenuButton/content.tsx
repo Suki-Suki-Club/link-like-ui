@@ -7,6 +7,12 @@ import {
 	StageMenuRoot,
 	StageMenuTick,
 	type StageMenuTone,
+	StageTrapezoidArtwork,
+	StageTrapezoidButtonRoot,
+	StageTrapezoidFrame,
+	StageTrapezoidLabel,
+	type StageTrapezoidSlant,
+	type StageTrapezoidTone,
 } from "./structure";
 
 export interface StageMenuButtonContentProps {
@@ -90,5 +96,45 @@ export function StageMenu({
 				</div>
 			))}
 		</StageMenuRoot>
+	);
+}
+
+export interface StageTrapezoidButtonProps {
+	/** Artwork shown in the upper window (supplied by the consumer). */
+	artwork?: ReactNode;
+	className?: string;
+	disabled?: boolean;
+	label: string;
+	onClick?: MouseEventHandler<HTMLButtonElement>;
+	slant?: StageTrapezoidSlant;
+	tone?: StageTrapezoidTone;
+}
+
+/**
+ * Trapezoid training/formation buttons under the stage menu bands:
+ * 147x73pt, artwork window over a solid label band. The pair uses
+ * opposite slants (see StageTrapezoidSlant).
+ */
+export function StageTrapezoidButton({
+	artwork,
+	className,
+	disabled,
+	label,
+	onClick,
+	slant = "narrow-bottom",
+	tone = "orange",
+}: StageTrapezoidButtonProps) {
+	return (
+		<StageTrapezoidButtonRoot
+			{...(className ? { className } : {})}
+			disabled={disabled}
+			onClick={onClick}
+			slant={slant}
+			tone={tone}
+		>
+			<StageTrapezoidFrame />
+			<StageTrapezoidArtwork slant={slant}>{artwork}</StageTrapezoidArtwork>
+			<StageTrapezoidLabel>{label}</StageTrapezoidLabel>
+		</StageTrapezoidButtonRoot>
 	);
 }

@@ -15,6 +15,7 @@ import { CasualModalCatalog } from "./system/CasualModalCatalog";
 import { ChannelTabBarCatalog } from "./system/ChannelTabBarCatalog";
 import { CardCatalog } from "./system/CardCatalog";
 import { FormCatalog } from "./system/FormCatalog";
+import { FormationStatsCatalog } from "./system/FormationStatsCatalog";
 import { GridMenuCatalog } from "./system/GridMenuCatalog";
 import { IconCatalog } from "./system/IconCatalog";
 import { IdolCardCatalog } from "./system/IdolCardCatalog";
@@ -263,6 +264,13 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Song Select Bar",
 		category: "System",
 		Page: SongSelectBarCatalog,
+	},
+	{
+		slug: "formation-stats",
+		path: "/system/formation-stats",
+		title: "Formation Stats",
+		category: "System",
+		Page: FormationStatsCatalog,
 	},
 	{
 		slug: "layout",

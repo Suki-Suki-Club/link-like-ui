@@ -116,6 +116,17 @@
 	--color-ll-meter-dot-empty: #b7b7b7;
 	--color-ll-deck-pill: #403f41;
 	--color-ll-deck-page: #ecc141;
+	--color-ll-bubble-red: #b43437;
+	--color-ll-formation-cream: #fdf0cd;
+	--color-ll-formation-orange: #ff9048;
+	--color-ll-formation-grid: #e9dcbd;
+	--color-ll-mood-pink: #ff86fa;
+	--color-ll-mood-blue: #355fdb;
+	--color-ll-bar-pink: #ea5de4;
+	--color-ll-trap-orange: #efaf60;
+	--color-ll-list-bottom-light: #f1f1f1;
+	--color-ll-list-bottom-disabled: #919fa9;
+	--color-ll-list-note-pink: #f78ec5;
 }
 
 @media not all and (min-width: 40rem) {

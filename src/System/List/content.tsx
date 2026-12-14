@@ -3,11 +3,14 @@ import { cn } from "../../utils";
 import { Separator } from "../Separator";
 import {
 	ListActionButton,
+	ListBottomActionBarShell,
+	ListBottomNote,
 	ListCard,
 	ListCardHeader,
 	ListCardHeading,
 	ListCardMeta,
 	ListCardText,
+	ListEmptyStateText,
 	ListExchangeButton,
 	ListExchangeMeta,
 	ListExchangeStatusPill,
@@ -201,5 +204,45 @@ export function ListExchangeRowCard({
 				</div>
 			</div>
 		</ListCard>
+	);
+}
+
+export interface ListEmptyStateProps {
+	className?: string;
+	text: string;
+}
+
+/** Empty list state: one centered line on the page background. */
+export function ListEmptyState({ className, text }: ListEmptyStateProps) {
+	return (
+		<div
+			className={cn(
+				"flex w-full flex-1 items-center justify-center px-6 py-16",
+				className,
+			)}
+		>
+			<ListEmptyStateText>{text}</ListEmptyStateText>
+		</div>
+	);
+}
+
+export interface ListBottomActionBarProps {
+	/** Buttons rendered on the right, e.g. ListBottomButton elements. */
+	actions: ReactNode;
+	className?: string;
+	/** Note text on the left; wrap emphasis in ListNoteAccent. */
+	note: ReactNode;
+}
+
+export function ListBottomActionBar({
+	actions,
+	className,
+	note,
+}: ListBottomActionBarProps) {
+	return (
+		<ListBottomActionBarShell className={className}>
+			<ListBottomNote>{note}</ListBottomNote>
+			<div className="flex shrink-0 items-center gap-1.5">{actions}</div>
+		</ListBottomActionBarShell>
 	);
 }

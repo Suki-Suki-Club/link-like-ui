@@ -316,3 +316,107 @@ export function ListExchangeButton({
 		/>
 	);
 }
+
+/** Centered empty-state line from the present box (glyph height 11.7pt). */
+export function ListEmptyStateText({
+	className,
+	...props
+}: HTMLAttributes<HTMLParagraphElement>) {
+	return (
+		<p
+			className={cn(
+				"ll-font-ja text-center text-[0.81rem] leading-normal font-semibold text-ll-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/**
+ * Bottom action bar above the dock on list screens: small note text on
+ * the left, action buttons grouped on the right.
+ */
+export function ListBottomActionBarShell({
+	className,
+	...props
+}: HTMLAttributes<HTMLDivElement>) {
+	return (
+		<div
+			className={cn(
+				"flex w-full items-center justify-between gap-3 bg-ll-true-white px-[0.73rem] py-[0.67rem]",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListBottomNote({
+	className,
+	...props
+}: HTMLAttributes<HTMLParagraphElement>) {
+	return (
+		<p
+			className={cn(
+				"ll-font-ja min-w-0 text-[0.66rem] leading-normal text-ll-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/** Pink emphasis inside the bottom-bar note. */
+export function ListNoteAccent({
+	className,
+	...props
+}: HTMLAttributes<HTMLSpanElement>) {
+	return (
+		<span className={cn("text-ll-list-note-pink", className)} {...props} />
+	);
+}
+
+const listBottomButtonVariants = tv({
+	base: "ll-font-ja ll-interactive-filter inline-flex h-[2.73rem] shrink-0 cursor-pointer items-center justify-center rounded-[0.38rem] text-[0.92rem] leading-none font-bold whitespace-nowrap focus-visible:outline-3 focus-visible:outline-ll-label disabled:cursor-not-allowed",
+	variants: {
+		tone: {
+			light: "bg-ll-list-bottom-light text-ll-gray",
+			disabled: "bg-ll-list-bottom-disabled text-ll-true-white",
+		},
+		size: {
+			md: "w-[5.19rem]",
+			lg: "w-[7.29rem]",
+			xl: "w-[7.67rem]",
+		},
+	},
+	defaultVariants: { tone: "light", size: "md" },
+});
+
+export interface ListBottomButtonProps
+	extends ButtonHTMLAttributes<HTMLButtonElement> {
+	size?: "md" | "lg" | "xl";
+	tone?: "light" | "disabled";
+}
+
+/**
+ * Bottom-bar button measured from the present box: 44pt tall, light gray
+ * for the history action and blue-gray when disabled. The enabled
+ * primary color is not in the reference material, so no such tone is
+ * offered.
+ */
+export function ListBottomButton({
+	className,
+	size = "md",
+	tone = "light",
+	type,
+	...props
+}: ListBottomButtonProps) {
+	return (
+		<button
+			type={type ?? "button"}
+			className={cn(listBottomButtonVariants({ size, tone }), className)}
+			{...props}
+		/>
+	);
+}

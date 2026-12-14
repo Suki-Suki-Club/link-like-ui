@@ -1,2 +1,9 @@
 export { CostBubble, type CostBubbleProps } from "./content";
-export { CostBubbleAccent, CostBubbleRoot, CostBubbleTail } from "./structure";
+export {
+	CostBubbleAccent,
+	CostBubbleRoot,
+	type CostBubbleRootProps,
+	CostBubbleTail,
+	type CostBubbleTailProps,
+	type CostBubbleVariant,
+} from "./structure";

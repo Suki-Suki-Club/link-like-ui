@@ -83,3 +83,19 @@ export function PageHeaderTitle({
 		/>
 	);
 }
+
+/** White currency pill shell: 72x14pt, semicircular caps. */
+export function PageHeaderCurrencyPillShell({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			className={cn(
+				"ll-font-ja relative z-1 ml-auto flex h-[0.88rem] min-w-[4.53rem] shrink-0 items-center gap-1.5 rounded-full bg-ll-true-white pr-[0.72rem] pl-[0.3rem] text-[0.62rem] leading-none font-bold text-ll-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
