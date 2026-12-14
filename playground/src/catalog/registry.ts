@@ -6,6 +6,7 @@ import { IconsCatalog } from "./icons/IconsCatalog";
 import { HomeDockCatalog } from "./layout/HomeDockCatalog";
 import { HomeStickerCatalog } from "./layout/HomeStickerCatalog";
 import { LayoutCatalog } from "./layout/LayoutCatalog";
+import { AreaSelectTicketCatalog } from "./system/AreaSelectTicketCatalog";
 import { AvatarCatalog } from "./system/AvatarCatalog";
 import { BadgeCatalog } from "./system/BadgeCatalog";
 import { ButtonCatalog } from "./system/ButtonCatalog";
@@ -24,6 +25,7 @@ import { PageHeaderCatalog } from "./system/PageHeaderCatalog";
 import { QuantityStepperCatalog } from "./system/QuantityStepperCatalog";
 import { RadioCatalog } from "./system/RadioCatalog";
 import { SeparatorCatalog } from "./system/SeparatorCatalog";
+import { StageChromeCatalog } from "./system/StageChromeCatalog";
 import { StageMenuButtonCatalog } from "./system/StageMenuButtonCatalog";
 import { StatPillCatalog } from "./system/StatPillCatalog";
 import { StatusHeaderCatalog } from "./system/StatusHeaderCatalog";
@@ -231,6 +233,20 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Quantity Stepper",
 		category: "System",
 		Page: QuantityStepperCatalog,
+	},
+	{
+		slug: "stage-chrome",
+		path: "/system/stage-chrome",
+		title: "Stage Chrome",
+		category: "System",
+		Page: StageChromeCatalog,
+	},
+	{
+		slug: "area-select-ticket",
+		path: "/system/area-select-ticket",
+		title: "Area Select Ticket",
+		category: "System",
+		Page: AreaSelectTicketCatalog,
 	},
 	{
 		slug: "layout",

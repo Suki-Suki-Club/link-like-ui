@@ -1,6 +1,9 @@
 import {
 	IdolCard,
 	IdolCardFormation,
+	IdolCardFormationFree,
+	IdolCardFormationGrid,
+	IdolCardFormationScrollbar,
 } from "../../../../src/System/IdolCard";
 import { CatalogPage } from "../kit/CatalogPage";
 import { VariantBlock } from "../kit/VariantBlock";
@@ -63,7 +66,7 @@ export function IdolCardCatalog() {
 				label="Formation panel"
 				code={`import { IdolCardFormation } from "@suki-suki-club/link-like-ui/System/IdolCard";\n\n<IdolCardFormation\n  name="Sample Member"\n  panelColor="#fad764"\n  chibiSrc={chibiSrc}\n  symbol={symbolSvg}\n  main={{ artworkSrc: src, artworkAlt: "", apLabel: "7" }}\n  side={{ artworkSrc: src, artworkAlt: "", apLabel: "5" }}\n/>`}
 			>
-				<div className="grid w-97.5 max-w-full grid-cols-3 gap-3 bg-ll-white px-3 pt-8 pb-3">
+				<div className="flex bg-ll-white px-6 pt-8 pb-3"><IdolCardFormationGrid className="w-[18.85rem] max-w-full">
 					<IdolCardFormation
 						chibiSrc={chibi("#f8b500")}
 						main={{
@@ -91,11 +94,21 @@ export function IdolCardCatalog() {
 						panelColor="#5383c3"
 						symbol={symbol}
 					/>
-					<IdolCardFormation
-						name="Sample C"
-						panelColor="#a2d7dd"
-						symbol={symbol}
+					<IdolCardFormationFree
+						logo={symbol}
+						side={{
+							apLabel: "5",
+							artworkAlt: "",
+							artworkSrc: artwork("#ff86c8", "#aa5fed"),
+						}}
+						side2={{
+							apLabel: "5",
+							artworkAlt: "",
+							artworkSrc: artwork("#65defc", "#938aff"),
+						}}
 					/>
+					</IdolCardFormationGrid>
+					<IdolCardFormationScrollbar className="ml-3" />
 				</div>
 			</VariantBlock>
 		</CatalogPage>

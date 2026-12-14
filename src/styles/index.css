@@ -90,6 +90,24 @@
 	--color-ll-stepper-value-edge: #827875;
 	--color-ll-bubble-blue: #5197e9;
 	--color-ll-bubble-pink: #f684c2;
+	--color-ll-stage-title-edge: #618ea9;
+	--color-ll-playpoint-gauge: #110e13;
+	--color-ll-playpoint-fill: #40c2ec;
+	--color-ll-playpoint-add: #edc142;
+	--color-ll-playpoint-add-shade: #f67746;
+	--color-ll-ticket-autumn: #c274e2;
+	--color-ll-ticket-autumn-band: #cc85e4;
+	--color-ll-ticket-autumn-circle: #dfaded;
+	--color-ll-ticket-autumn-bg-from: #f1e0f6;
+	--color-ll-ticket-autumn-bg-to: #faf2ff;
+	--color-ll-ticket-spring: #f480ae;
+	--color-ll-ticket-spring-band: #fd79a9;
+	--color-ll-ticket-spring-circle: #ffa5c8;
+	--color-ll-ticket-spring-bg-from: #fbdfec;
+	--color-ll-ticket-spring-bg-to: #ffeef6;
+	--color-ll-formation-free: #cdcdcd;
+	--color-ll-formation-scroll-thumb: #ffea8f;
+	--color-ll-formation-scroll-track: #808080;
 }
 
 @media not all and (min-width: 40rem) {

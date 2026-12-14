@@ -121,7 +121,7 @@ export function IdolCardFormationPanel({
 	return (
 		<IdolCardBase
 			className={cn(
-				"ll-font-ja relative block aspect-3/5 w-full text-left",
+				"ll-font-ja relative block aspect-[0.66] w-full text-left",
 				className,
 			)}
 			style={{ backgroundColor: panelColor, ...style }}
@@ -207,5 +207,46 @@ export function IdolCardFormationApLabel({
 			)}
 			{...props}
 		/>
+	);
+}
+
+/**
+ * Three-column formation grid traced from the deck screen: panel 274px,
+ * column gap 41px, row gap 50px at 1180px frame width (91.3 / 13.7 /
+ * 16.7pt at 393pt). Panels carry their own aspect ratio.
+ */
+export function IdolCardFormationGrid({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"grid grid-cols-3 gap-x-[0.86rem] gap-y-[1.04rem]",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/** Yellow formation scrollbar: 20px thumb over a thin gray track. */
+export function IdolCardFormationScrollbar({
+	className,
+	thumbRatio = 0.62,
+	...props
+}: ComponentPropsWithoutRef<"div"> & { thumbRatio?: number }) {
+	return (
+		<div
+			aria-hidden="true"
+			className={cn("relative w-[0.42rem]", className)}
+			{...props}
+		>
+			<span className="absolute top-0 bottom-0 left-1/2 w-px -translate-x-1/2 bg-ll-formation-scroll-track" />
+			<span
+				className="absolute top-0 left-0 w-full rounded-full bg-ll-formation-scroll-thumb"
+				style={{ height: `${thumbRatio * 100}%` }}
+			/>
+		</div>
 	);
 }
