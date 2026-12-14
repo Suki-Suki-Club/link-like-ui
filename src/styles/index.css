@@ -80,6 +80,9 @@
 	--color-ll-sticker-frame: #939393;
 	--color-ll-sticker-delete-from: #f5c2a9;
 	--color-ll-sticker-delete-to: #f190c6;
+	--color-ll-disabled-left: #a9cedf;
+	--color-ll-disabled-right: #b4b9e2;
+	--color-ll-notice-band: #729fff;
 }
 
 @media not all and (min-width: 40rem) {

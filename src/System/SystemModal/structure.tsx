@@ -36,7 +36,7 @@ const systemModalOverlayClassName = tv({
 });
 
 const systemModalContentClassName = tv({
-	base: "fixed top-1/2 left-1/2 max-h-[84dvh] w-[calc(100vw-1rem)] -translate-x-1/2 -translate-y-1/2 origin-center overflow-hidden rounded-[32px] border-none data-[state=open]:animate-[ll-system-modal-open_100ms_cubic-bezier(.93,.23,.71,.94)_both] data-[state=closed]:animate-[ll-system-modal-close_100ms_cubic-bezier(.93,.23,.71,.94)_both] focus-visible:outline-3 focus-visible:outline-ll-label",
+	base: "fixed top-1/2 left-1/2 max-h-[84dvh] w-[calc(100vw-1rem)] -translate-x-1/2 -translate-y-1/2 origin-center overflow-hidden rounded-[0.875rem] border-none data-[state=open]:animate-[ll-system-modal-open_100ms_cubic-bezier(.93,.23,.71,.94)_both] data-[state=closed]:animate-[ll-system-modal-close_100ms_cubic-bezier(.93,.23,.71,.94)_both] focus-visible:outline-3 focus-visible:outline-ll-label",
 	variants: {
 		width: {
 			sm: "max-w-87",
@@ -98,7 +98,7 @@ export function SystemModalHeader({
 	return (
 		<div
 			className={cn(
-				"ll-bg-system-gradient relative flex h-[3.15rem] items-center justify-center px-4",
+				"ll-bg-system-gradient relative flex h-[2.28rem] items-center justify-center px-4",
 				className,
 			)}
 			{...props}
@@ -107,12 +107,12 @@ export function SystemModalHeader({
 				className="pointer-events-none absolute inset-0 overflow-hidden"
 				aria-hidden="true"
 			>
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(0_0,50%_0,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(0_100%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(50%_0,100%_0,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(50%_100%,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(50%_0,75%_50%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-4 to-ll-prism-5" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(100%_0,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-5 to-ll-prism-6" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(0_0,50%_0,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(0_100%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(50%_0,100%_0,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(50%_100%,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(50%_0,75%_50%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-4 to-ll-prism-5" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(100%_0,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-5 to-ll-prism-6" />
 			</div>
 			{children}
 		</div>
@@ -165,7 +165,7 @@ export const SystemModalTitle = forwardRef<
 		<SystemModalTitlePrimitive
 			ref={ref}
 			className={cn(
-				"ll-font-ja relative z-1 text-[1.32rem] leading-none tracking-[0.03em] text-ll-white",
+				"ll-font-ja relative z-1 text-[1rem] leading-none font-bold tracking-[0.03em] text-ll-white",
 				className,
 			)}
 			{...props}

@@ -19,15 +19,53 @@ export function PageHeader({
 				className="pointer-events-none absolute inset-0 overflow-hidden"
 				aria-hidden="true"
 			>
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(0_0,50%_0,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(0_100%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(50%_0,100%_0,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(50%_100%,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(50%_0,75%_50%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-4 to-ll-prism-5" />
-				<span className="absolute top-0 right-0 h-full w-25 [clip-path:polygon(100%_0,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-5 to-ll-prism-6" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(0_0,50%_0,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(0_100%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-1 to-ll-prism-2" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(50%_0,100%_0,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(50%_100%,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-2 to-ll-prism-3" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(50%_0,75%_50%,50%_100%,25%_50%)] bg-linear-to-r from-ll-prism-4 to-ll-prism-5" />
+				<span className="absolute top-0 right-0 h-full w-[3.55rem] [clip-path:polygon(100%_0,100%_100%,75%_50%)] bg-linear-to-r from-ll-prism-5 to-ll-prism-6" />
 			</div>
 			{children}
 		</PageHeaderBase>
+	);
+}
+
+/**
+ * White logo band under the shop header bar (measured height 0.35 of the
+ * screen width). Logo artwork is supplied by the consumer as children.
+ */
+export function PageHeaderLogoBand({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"flex aspect-20/7 w-full flex-col items-center justify-center gap-2 bg-ll-white",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/**
+ * Solid notice band under the logo band (measured height 0.082 of the
+ * screen width, single-color blue with centered white text).
+ */
+export function PageHeaderNoticeBand({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"ll-font-ja flex aspect-61/5 w-full items-center justify-center bg-ll-notice-band px-4 text-center text-[0.92rem] leading-tight font-bold text-ll-white",
+				className,
+			)}
+			{...props}
+		/>
 	);
 }
 

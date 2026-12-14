@@ -1,1 +1,6 @@
-export { PageHeader, PageHeaderTitle } from "./structure";
+export {
+	PageHeader,
+	PageHeaderLogoBand,
+	PageHeaderNoticeBand,
+	PageHeaderTitle,
+} from "./structure";

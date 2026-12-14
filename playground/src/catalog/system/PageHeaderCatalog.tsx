@@ -1,5 +1,7 @@
 import {
 	PageHeader,
+	PageHeaderLogoBand,
+	PageHeaderNoticeBand,
 	PageHeaderTitle,
 } from "../../../../src/System/PageHeader";
 import { CatalogPage } from "../kit/CatalogPage";
@@ -19,6 +21,23 @@ export function PageHeaderCatalog() {
 					<PageHeader>
 						<PageHeaderTitle>Page Title</PageHeaderTitle>
 					</PageHeader>
+				</div>
+			</VariantBlock>
+			<VariantBlock
+				label="Shop header stack"
+				code={`<PageHeader><PageHeaderTitle>Shop</PageHeaderTitle></PageHeader>\n<PageHeaderLogoBand>{logo}</PageHeaderLogoBand>\n<PageHeaderNoticeBand>Choose an item to exchange.</PageHeaderNoticeBand>`}
+			>
+				<div className="w-97.5 max-w-full">
+					<PageHeader>
+						<PageHeaderTitle>Shop</PageHeaderTitle>
+					</PageHeader>
+					<PageHeaderLogoBand>
+						<span className="text-2xl font-bold text-ll-label">SAMPLE</span>
+						<span className="text-sm text-ll-gray">sample.store</span>
+					</PageHeaderLogoBand>
+					<PageHeaderNoticeBand>
+						Choose an item to exchange.
+					</PageHeaderNoticeBand>
 				</div>
 			</VariantBlock>
 		</CatalogPage>

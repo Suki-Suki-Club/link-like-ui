@@ -13,7 +13,7 @@ export function GridMenuCatalog() {
 	return (
 		<CatalogPage
 			title="Grid Menu"
-			description="Two-column grid of tappable menu tiles with a label and trailing icon."
+			description="Two-column grid of tappable menu tiles with a label and trailing icon. No direct original example confirmed yet; gap and tile radius follow the measured picker grids."
 		>
 			<VariantBlock
 				label="Grid of items"
