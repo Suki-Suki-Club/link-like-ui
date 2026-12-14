@@ -147,7 +147,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `9a0ca6d`     | `feat/blooming-quantity-stepper` | Add QuantityStepper + CostBubble traced from the skip-dialog frame | Permanent |
 | `4d79d8c`     | `feat/blooming-formation-grid-stage-chrome` | Formation grid/FREE panel, StageChrome half pills, AreaSelectTicket traced from frames | Permanent |
 | `f16cdb1`     | `feat/blooming-stage-info-song-select` | StageInfoPanel chips/reward circle and SongSelectBar/deck pills traced from frames | Permanent |
-| `pending`     | `feat/blooming-formation-present-chrome` | Add FormationStats band/mood/deck selector, List empty state + bottom action bar, PageHeader currency pill, StageTrapezoidButton, CostBubble alert variant traced from frames | Permanent |
+| `a57e038`     | `feat/blooming-formation-present-chrome` | Add FormationStats band/mood/deck selector, List empty state + bottom action bar, PageHeader currency pill, StageTrapezoidButton, CostBubble alert variant traced from frames | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
