@@ -1,6 +1,10 @@
 import {
+	ListBottomActionBar,
+	ListBottomButton,
+	ListEmptyState,
 	ListExchangeRowCard,
 	ListItems,
+	ListNoteAccent,
 	ListNoticeCard,
 	ListRoot,
 	ListRowCard,
@@ -127,6 +131,43 @@ export function ListCatalog() {
 							title="Sample Card B"
 						/>
 					</ListItems>
+				</div>
+			</VariantBlock>
+			<VariantBlock
+				label="Empty state + bottom action bar"
+				code={`<ListEmptyState text="No items to receive." />\n<ListBottomActionBar\n  note={<>Items expire after <ListNoteAccent>7 days</ListNoteAccent>.</>}\n  actions={<>\n    <ListBottomButton>History</ListBottomButton>\n    <ListBottomButton size="lg" tone="disabled" disabled>Receive all</ListBottomButton>\n  </>}\n/>`}
+			>
+				<div className="flex w-97.5 max-w-full flex-col bg-ll-page-bg">
+					<ListEmptyState text="No items to receive." />
+					<ListBottomActionBar
+						actions={
+							<>
+								<ListBottomButton>History</ListBottomButton>
+								<ListBottomButton disabled size="lg" tone="disabled">
+									Receive all
+								</ListBottomButton>
+							</>
+						}
+						note={
+							<>
+								Items expire <ListNoteAccent>7 days</ListNoteAccent> after
+								delivery.
+							</>
+						}
+					/>
+				</div>
+			</VariantBlock>
+			<VariantBlock label="Bottom action bar (single action)">
+				<div className="w-97.5 max-w-full bg-ll-page-bg">
+					<ListBottomActionBar
+						actions={<ListBottomButton size="xl">History</ListBottomButton>}
+						note={
+							<>
+								Items expire <ListNoteAccent>7 days</ListNoteAccent> after
+								delivery. Check the list before receiving.
+							</>
+						}
+					/>
 				</div>
 			</VariantBlock>
 		</CatalogPage>

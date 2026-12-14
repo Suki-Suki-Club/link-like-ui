@@ -1,4 +1,7 @@
-import { StageMenu } from "../../../../src/System/StageMenuButton";
+import {
+	StageMenu,
+	StageTrapezoidButton,
+} from "../../../../src/System/StageMenuButton";
 import { CatalogPage } from "../kit/CatalogPage";
 import { VariantBlock } from "../kit/VariantBlock";
 
@@ -68,6 +71,37 @@ export function StageMenuButtonCatalog() {
 								tone: "grand-prix",
 							},
 						]}
+					/>
+				</div>
+			</VariantBlock>
+			<VariantBlock
+				label="Trapezoid pair"
+				code={`<StageTrapezoidButton tone="orange" slant="narrow-bottom" label="Training" artwork={...} />\n<StageTrapezoidButton tone="pink" slant="wide-bottom" label="Formation" artwork={...} />`}
+			>
+				<div className="flex w-97.5 max-w-full items-start justify-between bg-ll-white px-2 py-4">
+					<StageTrapezoidButton
+						artwork={
+							<span className="flex h-full items-center justify-center gap-2 text-ll-trap-orange">
+								<Glyph d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z" />
+								<Glyph d="M4 20V9l8-5 8 5v11M9 20v-6h6v6" />
+								<Glyph d="M5 8h14v12H5zM5 8l3-4h8l3 4" />
+							</span>
+						}
+						label="Training"
+						slant="narrow-bottom"
+						tone="orange"
+					/>
+					<StageTrapezoidButton
+						artwork={
+							<span className="flex h-full items-center justify-center gap-2 text-ll-stage-quest">
+								<Glyph d="M5 8h14v12H5zM5 8l3-4h8l3 4" />
+								<Glyph d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z" />
+								<Glyph d="M4 20V9l8-5 8 5v11M9 20v-6h6v6" />
+							</span>
+						}
+						label="Formation"
+						slant="wide-bottom"
+						tone="pink"
 					/>
 				</div>
 			</VariantBlock>

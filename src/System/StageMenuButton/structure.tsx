@@ -122,3 +122,107 @@ export function StageMenuRoot({
 		/>
 	);
 }
+
+const stageTrapezoidVariants = tv({
+	base: "ll-font-ja group relative block h-[4.6rem] w-[9.2rem] shrink-0 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ll-label disabled:cursor-not-allowed disabled:grayscale",
+	variants: {
+		tone: {
+			orange: "[--ll-trap-color:var(--color-ll-trap-orange)]",
+			pink: "[--ll-trap-color:var(--color-ll-stage-quest)]",
+		},
+		slant: {
+			// Left button of the pair: both sides slope in toward the bottom.
+			"narrow-bottom": "[clip-path:polygon(0_0,100%_0,85%_100%,15%_100%)]",
+			// Right button: left side slopes out toward the bottom, right
+			// edge flat where it meets the screen edge.
+			"wide-bottom": "[clip-path:polygon(22%_0,100%_0,100%_100%,0_100%)]",
+		},
+	},
+	defaultVariants: { tone: "orange", slant: "narrow-bottom" },
+});
+
+export type StageTrapezoidTone = "orange" | "pink";
+export type StageTrapezoidSlant = "narrow-bottom" | "wide-bottom";
+
+export interface StageTrapezoidButtonRootProps
+	extends ComponentPropsWithoutRef<typeof StageMenuButtonBase> {
+	slant?: StageTrapezoidSlant;
+	tone?: StageTrapezoidTone;
+}
+
+export function StageTrapezoidButtonRoot({
+	className,
+	slant = "narrow-bottom",
+	tone = "orange",
+	...props
+}: StageTrapezoidButtonRootProps) {
+	return (
+		<StageMenuButtonBase
+			className={cn(stageTrapezoidVariants({ slant, tone }), className)}
+			{...props}
+		/>
+	);
+}
+
+/** Solid trapezoid frame behind the artwork window and label band. */
+export function StageTrapezoidFrame({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			aria-hidden="true"
+			className={cn(
+				"absolute inset-0 bg-(--ll-trap-color) transition-[filter] duration-150 group-hover:brightness-105",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+const stageTrapezoidArtworkVariants = tv({
+	base: "absolute top-[0.16rem] right-[0.3rem] left-[0.3rem] block h-[2.55rem] overflow-hidden bg-ll-true-white [&_img]:size-full [&_img]:object-cover",
+	variants: {
+		slant: {
+			"narrow-bottom": "[clip-path:polygon(2%_0,98%_0,90%_100%,10%_100%)]",
+			"wide-bottom": "[clip-path:polygon(12%_0,100%_0,100%_100%,2%_100%)]",
+		},
+	},
+	defaultVariants: { slant: "narrow-bottom" },
+});
+
+export interface StageTrapezoidArtworkProps
+	extends ComponentPropsWithoutRef<"span"> {
+	slant?: StageTrapezoidSlant;
+}
+
+/** Artwork window in the upper 58% of the trapezoid, clipped to match. */
+export function StageTrapezoidArtwork({
+	className,
+	slant = "narrow-bottom",
+	...props
+}: StageTrapezoidArtworkProps) {
+	return (
+		<span
+			className={cn(stageTrapezoidArtworkVariants({ slant }), className)}
+			{...props}
+		/>
+	);
+}
+
+/** White bold label centered in the lower band. */
+export function StageTrapezoidLabel({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			className={cn(
+				"absolute right-0 bottom-0 left-0 flex h-[1.92rem] items-center justify-center text-[1.35rem] leading-none font-extrabold tracking-[0.08em] text-ll-true-white",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}

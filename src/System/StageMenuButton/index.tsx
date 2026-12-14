@@ -4,6 +4,8 @@ export {
 	type StageMenuButtonContentProps,
 	type StageMenuItemDefinition,
 	type StageMenuProps,
+	StageTrapezoidButton,
+	type StageTrapezoidButtonProps,
 } from "./content";
 export {
 	StageMenuBand,
@@ -14,4 +16,12 @@ export {
 	StageMenuRoot,
 	StageMenuTick,
 	type StageMenuTone,
+	StageTrapezoidArtwork,
+	type StageTrapezoidArtworkProps,
+	StageTrapezoidButtonRoot,
+	type StageTrapezoidButtonRootProps,
+	StageTrapezoidFrame,
+	StageTrapezoidLabel,
+	type StageTrapezoidSlant,
+	type StageTrapezoidTone,
 } from "./structure";

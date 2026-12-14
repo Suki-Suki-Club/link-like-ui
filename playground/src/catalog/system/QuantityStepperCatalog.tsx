@@ -26,6 +26,7 @@ export function QuantityStepperCatalog() {
 					<CostBubble>
 						Points 33 ▸ <CostBubbleAccent>23</CostBubbleAccent>
 					</CostBubble>
+					<CostBubble variant="alert">Opening soon</CostBubble>
 				</div>
 			</VariantBlock>
 			<VariantBlock label="Mid-range">
