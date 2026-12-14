@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.18.2
+
+### Patch Changes
+
+- [#68](https://github.com/Suki-Suki-Club/link-like-ui/pull/68) [`5944e39`](https://github.com/Suki-Suki-Club/link-like-ui/commit/5944e39f602ed42054c0011e649bbcce2f8c6079) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Accessibility and packaging fixes from a quality audit, with no visual changes to measured colors or geometry: form labels are now associated with their controls (htmlFor/id, required forwarded, error text wired via aria-describedby/aria-invalid) and form controls show a focus outline; cluster tiles and the dock menu button expose accessible names including notification state; QuantityStepper value is a real keyboard-operable spinbutton (arrows/Home/End); RadioField option labels are real labels instead of extra buttons and group labels are connected via aria-labelledby; handler-less action buttons (StatusHeader, MeterPill, PlayPointPill, SongSelectBar, DeckSelectorPill) render disabled instead of focusable dead buttons, and SongSelectBar no longer exposes a duplicate control; the home menu sheet no longer claims aria-modal and is inert while closed; Tab/ModalTab/Toggle/GridMenuItem/LayoutRoundButton/CasualModal gain focus-visible outlines; progress bars are named; package.json declares sideEffects for CSS only so bundlers can tree-shake entries.
+
 ## 0.18.1
 
 ### Patch Changes
