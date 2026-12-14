@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.11.1
+
+### Patch Changes
+
+- [#36](https://github.com/Suki-Suki-Club/link-like-ui/pull/36) [`ee7bf69`](https://github.com/Suki-Suki-Club/link-like-ui/commit/ee7bf6944f620cdc779e7cae065162942d1e000b) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Measured audit fixes from reference frames: CasualModal overlay is a dark scrim (black 67%, was white 55%) and its title is larger; CasualButton md/lg match the measured 97x34pt dialog buttons; NEW pill and notification dot match measured 30.7x16.3pt / 16.7pt; home tile label font matches the measured ~8.7pt.
+
 ## 0.11.0
 
 ### Minor Changes
