@@ -1,5 +1,18 @@
 # @suki-suki-club/link-like-ui
 
+## 0.17.0
+
+### Minor Changes
+
+- [#57](https://github.com/Suki-Suki-Club/link-like-ui/pull/57) [`a17c0ad`](https://github.com/Suki-Suki-Club/link-like-ui/commit/a17c0adf681649a0880248e4500c6870ed4daf7e) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add consumer-driven extensions built on measured tokens (not traced
+  originals): GlassPill (pill/chip on the measured glass surface),
+  Checkbox/CheckboxField (native input), and ThumbnailGrid (selectable
+  3:4 thumbnail picker). StreamCard gains a non-button thumbnail variant
+  (`interactive={false}`), a glass date chip (`dateLabel`), and a
+  title-action slot; SectionHeading gains a small size and badge slot;
+  ListRowCard gains a secondary action slot, optional icon/description,
+  a raw leading slot, and ReactNode title/description.
+
 ## 0.16.0
 
 ### Minor Changes
