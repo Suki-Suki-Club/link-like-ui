@@ -23,6 +23,7 @@ import { PageHeaderCatalog } from "./system/PageHeaderCatalog";
 import { RadioCatalog } from "./system/RadioCatalog";
 import { SeparatorCatalog } from "./system/SeparatorCatalog";
 import { StageMenuButtonCatalog } from "./system/StageMenuButtonCatalog";
+import { StatPillCatalog } from "./system/StatPillCatalog";
 import { StatusHeaderCatalog } from "./system/StatusHeaderCatalog";
 import { StreamCardCatalog } from "./system/StreamCardCatalog";
 import { SliderCatalog } from "./system/SliderCatalog";
@@ -214,6 +215,13 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Idol Card",
 		category: "System",
 		Page: IdolCardCatalog,
+	},
+	{
+		slug: "stat-pill",
+		path: "/system/stat-pill",
+		title: "Stat Pill",
+		category: "System",
+		Page: StatPillCatalog,
 	},
 	{
 		slug: "layout",

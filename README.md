@@ -53,7 +53,7 @@ The playground (`pnpm run play`) catalogs every component with examples.
   `System/Form`, `System/GridMenu`, `System/Icon`, `System/IdolCard`,
   `System/List`, `System/Loading`, `System/ModalTab`, `System/PageHeader`,
   `System/Radio`, `System/Separator`, `System/Slider`,
-  `System/StageMenuButton`, `System/StatusHeader`, `System/StreamCard`
+  `System/StageMenuButton`, `System/StatPill`, `System/StatusHeader`, `System/StreamCard`
   (with `SectionHeading`), `System/SystemModal`, `System/Tab`,
   `System/Table`, `System/TapEffect`, `System/Toggle`
 - Data: `Data/Members`, `Data/Generations`, `Data/Units`
