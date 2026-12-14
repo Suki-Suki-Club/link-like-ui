@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.18.0
+
+### Minor Changes
+
+- [#60](https://github.com/Suki-Suki-Club/link-like-ui/pull/60) [`89cbf4b`](https://github.com/Suki-Suki-Club/link-like-ui/commit/89cbf4b439a9f7972498825318e9fdb383722f95) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Consumer-driven ListRowCard extensions on measured tokens (not traced originals): action/secondary-action icon nodes and aria-labels (icon-only actions allowed), `titleWrap` for wrapping instead of truncating titles, and `metaVariant="inline"` plain in-row meta next to the measured pill, plus `density="compact"` p-3/gap-3 rows. Adds `ListRowMetaInline` and `ListRowTitle` `wrap` prop. Defaults unchanged.
+
 ## 0.17.0
 
 ### Minor Changes
