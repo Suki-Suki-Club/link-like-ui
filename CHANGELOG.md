@@ -1,5 +1,15 @@
 # @suki-suki-club/link-like-ui
 
+## 0.11.0
+
+### Minor Changes
+
+- [#32](https://github.com/Suki-Suki-Club/link-like-ui/pull/32) [`b353abd`](https://github.com/Suki-Suki-Club/link-like-ui/commit/b353abd743cbc39dca09fba4d6198460f9fac102) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add `clockVariant="stacked"` to Layout/HomeScreen: the original custom home clock measured from the official note screenshot (vertical two-digit hours over minutes, narrower block, date wider than the digits). The default clock is unchanged.
+
+### Patch Changes
+
+- [#34](https://github.com/Suki-Suki-Club/link-like-ui/pull/34) [`33be6f9`](https://github.com/Suki-Suki-Club/link-like-ui/commit/33be6f9c0d79d131c2350a574e4e7aae62ef1fcb) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Measured fidelity: glass surface white 22% -> 28% (joint white-alpha/scrim fit on reference frames; sheet radius already matches), and ChannelTabBar artwork is a 36px circle (not a rounded rectangle) with a 4.5px notification dot and no white ring, per Connect frame.
+
 ## 0.10.0
 
 ### Minor Changes
