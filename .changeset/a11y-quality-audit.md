@@ -1,0 +1,5 @@
+---
+"@suki-suki-club/link-like-ui": patch
+---
+
+Accessibility and packaging fixes from a quality audit, with no visual changes to measured colors or geometry: form labels are now associated with their controls (htmlFor/id, required forwarded, error text wired via aria-describedby/aria-invalid) and form controls show a focus outline; cluster tiles and the dock menu button expose accessible names including notification state; QuantityStepper value is a real keyboard-operable spinbutton (arrows/Home/End); RadioField option labels are real labels instead of extra buttons and group labels are connected via aria-labelledby; handler-less action buttons (StatusHeader, MeterPill, PlayPointPill, SongSelectBar, DeckSelectorPill) render disabled instead of focusable dead buttons, and SongSelectBar no longer exposes a duplicate control; the home menu sheet no longer claims aria-modal and is inert while closed; Tab/ModalTab/Toggle/GridMenuItem/LayoutRoundButton/CasualModal gain focus-visible outlines; progress bars are named; package.json declares sideEffects for CSS only so bundlers can tree-shake entries.

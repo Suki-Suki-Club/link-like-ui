@@ -14,7 +14,7 @@ export const Toggle = forwardRef<
 		<TogglePrimitive
 			ref={ref}
 			className={cn(
-				"ll-bg-system-gradient inline-flex h-8 w-8 shrink-0 aspect-square cursor-pointer items-center justify-center rounded-full text-ll-white hover:brightness-95 data-[state=off]:bg-none! data-[state=off]:bg-ll-toggle-off",
+				"ll-bg-system-gradient inline-flex h-8 w-8 shrink-0 aspect-square cursor-pointer items-center justify-center rounded-full text-ll-white hover:brightness-95 data-[state=off]:bg-none! data-[state=off]:bg-ll-toggle-off focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}

@@ -57,7 +57,7 @@ export function QuantityStepperValue({
 	return (
 		<QuantityStepperValueBase
 			className={cn(
-				"grid h-[1.9rem] w-[5.56rem] place-items-center rounded-[0.21rem] border border-ll-stepper-value-edge bg-ll-stepper-value text-base leading-none font-bold text-ll-casual-ink tabular-nums shadow-[inset_0_2px_0_color-mix(in_srgb,var(--color-ll-stepper-value-edge)_45%,transparent)]",
+				"grid h-[1.9rem] w-[5.56rem] place-items-center rounded-[0.21rem] border border-ll-stepper-value-edge bg-ll-stepper-value text-base leading-none font-bold text-ll-casual-ink tabular-nums shadow-[inset_0_2px_0_color-mix(in_srgb,var(--color-ll-stepper-value-edge)_45%,transparent)] focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}

@@ -80,8 +80,8 @@ export function HomeLayoutSheet({
 	return (
 		<LayoutSheet
 			role="dialog"
-			aria-modal="true"
-			aria-hidden={!isMenuOpen}
+			aria-label="Menu"
+			inert={!isMenuOpen}
 			className={
 				isMenuOpen
 					? homeMenuEnterAnimationClass

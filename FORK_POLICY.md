@@ -152,6 +152,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `91164a3` | `feat/blooming-list-row-card-actions` | Consumer-driven ListRowCard action icon/aria-label, wrapping title, inline meta | Permanent |
 | `114311b` | `fix/blooming-list-action-cursor` | ListActionButton cursor-pointer parity with sibling list buttons | Permanent |
 | 33638d2 | `chore/blooming-readme-exports` | README: note composed/primitive sub-exports per module (docs only) | Permanent |
+| pending | `fix/blooming-a11y-quality-audit` | A11y/packaging audit fixes: form label association, spinbutton keyboard, radio labels, dead-button disabling, sheet inert, focus-visible, sideEffects | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 

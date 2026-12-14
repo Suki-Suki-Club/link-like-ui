@@ -29,11 +29,16 @@ export function SongSelectBar({
 }: SongSelectBarProps) {
 	return (
 		<div className={`flex items-center ${className ?? ""}`}>
-			<SongJacketFrame aria-label={label} onClick={onSelect}>
+			<SongJacketFrame
+				aria-hidden="true"
+				disabled={!onSelect}
+				onClick={onSelect}
+				tabIndex={-1}
+			>
 				+
 			</SongJacketFrame>
 			<SongPlayTriangle className="mr-[0.81rem] ml-[0.9rem]" />
-			<SongBarShell onClick={onSelect}>
+			<SongBarShell disabled={!onSelect} onClick={onSelect}>
 				<SongBarBand>
 					<SongBarMarker />
 					<span className="truncate">{label}</span>
@@ -67,7 +72,7 @@ export function DeckSelectorPill({
 }: DeckSelectorPillProps) {
 	return (
 		<div className={`flex items-center gap-[0.48rem] ${className ?? ""}`}>
-			<DeckNamePillShell onClick={onEdit}>
+			<DeckNamePillShell disabled={!onEdit} onClick={onEdit}>
 				<span className="truncate">{label}</span>
 				{editIcon ? (
 					<span className="ml-auto flex shrink-0 items-center [&_svg]:size-[0.55rem]">
@@ -76,7 +81,7 @@ export function DeckSelectorPill({
 				) : null}
 			</DeckNamePillShell>
 			{pageLabel ? (
-				<DeckPagePillShell onClick={onPage}>
+				<DeckPagePillShell disabled={!onPage} onClick={onPage}>
 					{pageIcon ? (
 						<span className="flex shrink-0 items-center [&_svg]:size-[0.55rem]">
 							{pageIcon}
