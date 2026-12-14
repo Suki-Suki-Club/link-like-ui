@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.15.0
+
+### Minor Changes
+
+- [#51](https://github.com/Suki-Suki-Club/link-like-ui/pull/51) [`1df0880`](https://github.com/Suki-Suki-Club/link-like-ui/commit/1df0880aa6f67033c03b70cb121c639ac1a66323) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add StageInfoPanel (orange label chip, brown dot-meter chip, reward icon circle) and SongSelectBar (empty-state song selector, deck selector pills), traced from the reference stage frames.
+
 ## 0.14.0
 
 ### Minor Changes
