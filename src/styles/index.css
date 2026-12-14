@@ -108,6 +108,14 @@
 	--color-ll-formation-free: #cdcdcd;
 	--color-ll-formation-scroll-thumb: #ffea8f;
 	--color-ll-formation-scroll-track: #808080;
+	--color-ll-stage-label: #e46b25;
+	--color-ll-stage-brown: #4f2b24;
+	--color-ll-stage-brown-deep: #3b2722;
+	--color-ll-stage-band: #71615d;
+	--color-ll-meter-dot: #f583ad;
+	--color-ll-meter-dot-empty: #b7b7b7;
+	--color-ll-deck-pill: #403f41;
+	--color-ll-deck-page: #ecc141;
 }
 
 @media not all and (min-width: 40rem) {

@@ -31,6 +31,8 @@ import { StatPillCatalog } from "./system/StatPillCatalog";
 import { StatusHeaderCatalog } from "./system/StatusHeaderCatalog";
 import { StreamCardCatalog } from "./system/StreamCardCatalog";
 import { SliderCatalog } from "./system/SliderCatalog";
+import { SongSelectBarCatalog } from "./system/SongSelectBarCatalog";
+import { StageInfoPanelCatalog } from "./system/StageInfoPanelCatalog";
 import { SystemModalCatalog } from "./system/SystemModalCatalog";
 import { TabCatalog } from "./system/TabCatalog";
 import { TapEffectCatalog } from "./system/TapEffectCatalog";
@@ -247,6 +249,20 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Area Select Ticket",
 		category: "System",
 		Page: AreaSelectTicketCatalog,
+	},
+	{
+		slug: "stage-info-panel",
+		path: "/system/stage-info-panel",
+		title: "Stage Info Panel",
+		category: "System",
+		Page: StageInfoPanelCatalog,
+	},
+	{
+		slug: "song-select-bar",
+		path: "/system/song-select-bar",
+		title: "Song Select Bar",
+		category: "System",
+		Page: SongSelectBarCatalog,
 	},
 	{
 		slug: "layout",
