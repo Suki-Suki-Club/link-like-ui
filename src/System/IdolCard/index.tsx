@@ -1,6 +1,18 @@
-export { IdolCard, type IdolCardProps } from "./content";
+export {
+	IdolCard,
+	IdolCardFormation,
+	type IdolCardFormationProps,
+	type IdolCardFormationSlotData,
+	type IdolCardProps,
+} from "./content";
 export {
 	IdolCardArtwork,
+	IdolCardFormationApLabel,
+	IdolCardFormationEmptySlot,
+	IdolCardFormationNamePlate,
+	IdolCardFormationPanel,
+	IdolCardFormationSlot,
+	IdolCardFormationVerticalLabel,
 	IdolCardFrame,
 	type IdolCardFrameProps,
 	IdolCardMeta,

@@ -111,3 +111,101 @@ export function IdolCardMeta({
 		/>
 	);
 }
+
+export function IdolCardFormationPanel({
+	className,
+	panelColor,
+	style,
+	...props
+}: ComponentPropsWithoutRef<"article"> & { panelColor: string }) {
+	return (
+		<IdolCardBase
+			className={cn(
+				"ll-font-ja relative block aspect-3/5 w-full text-left",
+				className,
+			)}
+			style={{ backgroundColor: panelColor, ...style }}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardFormationNamePlate({
+	className,
+	panelColor,
+	style,
+	...props
+}: ComponentPropsWithoutRef<"p"> & { panelColor: string }) {
+	return (
+		<p
+			className={cn(
+				"absolute -top-[0.55rem] right-0 z-20 max-w-[72%] truncate px-1.5 py-0.5 text-[0.62rem] leading-none font-extrabold text-ll-true-white",
+				className,
+			)}
+			style={{ backgroundColor: panelColor, ...style }}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardFormationVerticalLabel({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			className={cn(
+				"absolute z-10 text-[0.58rem] leading-none font-extrabold tracking-[0.14em] text-ll-true-white [writing-mode:vertical-rl] transform-[rotate(180deg)]",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardFormationSlot({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"absolute z-10 aspect-5/7 overflow-hidden rounded-[0.3rem] border-2 border-ll-card-frame bg-ll-modal-content-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardFormationEmptySlot({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"flex h-full w-full items-center justify-center bg-ll-slot-empty text-[1rem] font-bold text-ll-true-white bg-[repeating-linear-gradient(45deg,transparent,transparent_4px,color-mix(in_srgb,var(--color-ll-gray)_22%,transparent)_4px,color-mix(in_srgb,var(--color-ll-gray)_22%,transparent)_5px)]",
+				className,
+			)}
+			{...props}
+		>
+			+
+		</div>
+	);
+}
+
+export function IdolCardFormationApLabel({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			className={cn(
+				"absolute top-0 left-0 z-10 bg-ll-card-frame/72 px-1 py-0.5 text-[0.62rem] leading-none font-extrabold text-ll-true-white tabular-nums",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
