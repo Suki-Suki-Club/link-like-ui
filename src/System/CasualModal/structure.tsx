@@ -16,7 +16,7 @@ import {
 } from "./primitives";
 
 const casualModalOverlayClassName = tv({
-	base: "fixed inset-0 bg-ll-white/55 transition-opacity duration-180 ease-out data-[state=closed]:duration-160 data-[state=closed]:ease-in data-[state=closed]:opacity-0 data-[state=open]:opacity-100",
+	base: "fixed inset-0 bg-black/67 transition-opacity duration-180 ease-out data-[state=closed]:duration-160 data-[state=closed]:ease-in data-[state=closed]:opacity-0 data-[state=open]:opacity-100",
 });
 
 const casualModalContentClassName = tv({
@@ -146,7 +146,7 @@ export const CasualModalTitle = forwardRef<
 		<CasualModalTitlePrimitive
 			ref={ref}
 			className={cn(
-				"ll-font-ja ll-casual-title-text text-center text-[1.25rem] leading-none font-bold tracking-[0.05em] text-ll-true-white",
+				"ll-font-ja ll-casual-title-text text-center text-[1.35rem] leading-none font-bold tracking-[0.05em] text-ll-true-white",
 				className,
 			)}
 			{...props}

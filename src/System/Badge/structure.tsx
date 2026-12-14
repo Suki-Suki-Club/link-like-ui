@@ -15,7 +15,7 @@ const badgeVariants = tv({
 			accent: "bg-ll-badge-accent text-ll-white",
 			mutual:
 				"border border-ll-mutual-text bg-ll-mutual-bg text-ll-mutual-text",
-			new: "rounded-full bg-ll-notification px-2.5 text-ll-white",
+			new: "rounded-full bg-ll-notification px-1.5 py-[0.22rem] text-ll-white",
 		},
 	},
 	defaultVariants: {

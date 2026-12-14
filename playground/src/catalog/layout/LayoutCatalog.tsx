@@ -4,7 +4,7 @@ import type {
 	HomeScreenBannerInput,
 	HomeScreenMenuItemInput,
 } from "../../../../src/Home/Layout";
-import { HomeScreen } from "../../../../src/Home/Layout";
+import { HomeScreen, LayoutRoundButton } from "../../../../src/Home/Layout";
 import { CatalogPage } from "../kit/CatalogPage";
 import { VariantBlock } from "../kit/VariantBlock";
 
@@ -75,6 +75,15 @@ export function LayoutCatalog() {
 						menuItems={menuItems}
 						clockVariant="stacked"
 					/>
+				</div>
+			</VariantBlock>
+			<VariantBlock
+				label="LayoutRoundButton"
+				code={`import { LayoutRoundButton } from "@suki-suki-club/link-like-ui/Home/Layout";\n\n<LayoutRoundButton aria-label="Help">?</LayoutRoundButton>`}
+			>
+				<div className="flex items-center gap-3">
+					<LayoutRoundButton aria-label="Help">?</LayoutRoundButton>
+					<LayoutRoundButton aria-label="Add">+</LayoutRoundButton>
 				</div>
 			</VariantBlock>
 		</CatalogPage>
