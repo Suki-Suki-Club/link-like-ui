@@ -21,6 +21,7 @@ import { ListCatalog } from "./system/ListCatalog";
 import { LoadingCatalog } from "./system/LoadingCatalog";
 import { ModalTabCatalog } from "./system/ModalTabCatalog";
 import { PageHeaderCatalog } from "./system/PageHeaderCatalog";
+import { QuantityStepperCatalog } from "./system/QuantityStepperCatalog";
 import { RadioCatalog } from "./system/RadioCatalog";
 import { SeparatorCatalog } from "./system/SeparatorCatalog";
 import { StageMenuButtonCatalog } from "./system/StageMenuButtonCatalog";
@@ -223,6 +224,13 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Stat Pill",
 		category: "System",
 		Page: StatPillCatalog,
+	},
+	{
+		slug: "quantity-stepper",
+		path: "/system/quantity-stepper",
+		title: "Quantity Stepper",
+		category: "System",
+		Page: QuantityStepperCatalog,
 	},
 	{
 		slug: "layout",

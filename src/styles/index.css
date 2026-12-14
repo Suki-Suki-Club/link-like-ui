@@ -83,6 +83,13 @@
 	--color-ll-disabled-left: #a9cedf;
 	--color-ll-disabled-right: #b4b9e2;
 	--color-ll-notice-band: #729fff;
+	--color-ll-stepper-disabled: #b5b4b5;
+	--color-ll-stepper-disabled-shade: #918d8c;
+	--color-ll-stepper-shade: #ec8636;
+	--color-ll-stepper-value: #d6d6d6;
+	--color-ll-stepper-value-edge: #827875;
+	--color-ll-bubble-blue: #5197e9;
+	--color-ll-bubble-pink: #f684c2;
 }
 
 @media not all and (min-width: 40rem) {

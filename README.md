@@ -59,7 +59,8 @@ The playground (`pnpm run play`) catalogs every component with examples.
   `System/List` (with `ListRowCard`, `ListExchangeRowCard`, `ListNoticeCard`),
   `System/Loading`, `System/ModalTab`, `System/PageHeader` (with shop
   `PageHeaderLogoBand` / `PageHeaderNoticeBand`),
-  `System/Radio`, `System/Separator`, `System/Slider`,
+  `System/QuantityStepper`, `System/CostBubble`, `System/Radio`,
+  `System/Separator`, `System/Slider`,
   `System/StageMenuButton`, `System/StatPill`, `System/StatusHeader`, `System/StreamCard`
   (with `SectionHeading`), `System/SystemModal`, `System/Tab`,
   `System/Table`, `System/TapEffect`, `System/Toggle`
