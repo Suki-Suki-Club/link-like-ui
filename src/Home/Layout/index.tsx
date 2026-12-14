@@ -13,3 +13,4 @@ export {
 	type LayoutVariant,
 } from "./content";
 export { LayoutRoundButton } from "./Header/structure";
+export { LayoutStickerLayer } from "./structure";

@@ -42,6 +42,7 @@ import {
 	LayoutRoot,
 	LayoutScenery,
 	LayoutScrim,
+	LayoutStickerLayer,
 } from "./structure";
 import { useHomeLayoutState } from "./useHomeLayoutState";
 
@@ -74,6 +75,8 @@ export interface LayoutProps {
 
 	children?: ReactNode;
 	sheetBottomContent?: ReactNode;
+	/** Home custom pieces (HomeSticker) placed over the wallpaper. Opt-in; unset keeps the home DOM unchanged. */
+	stickerContent?: ReactNode;
 }
 
 export type LayoutTileIllustrationDefinition =
@@ -174,6 +177,7 @@ function HomeLayout({
 	rightContent,
 	showClock,
 	sheetBottomContent,
+	stickerContent,
 	topBanners,
 }: Omit<LayoutProps, "variant">) {
 	const {
@@ -250,6 +254,9 @@ function HomeLayout({
 					</LayoutScenery>
 				</>
 			)}
+			{stickerContent != null && children == null ? (
+				<LayoutStickerLayer>{stickerContent}</LayoutStickerLayer>
+			) : null}
 			<HomeLayoutHeader
 				battery={battery}
 				centerContent={centerContent}

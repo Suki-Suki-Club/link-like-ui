@@ -77,6 +77,9 @@
 	--color-ll-stage-grand-prix: #6097ed;
 	--color-ll-card-frame: #3a3230;
 	--color-ll-slot-empty: #8f8f8f;
+	--color-ll-sticker-frame: #939393;
+	--color-ll-sticker-delete-from: #f5c2a9;
+	--color-ll-sticker-delete-to: #f190c6;
 }
 
 @media not all and (min-width: 40rem) {

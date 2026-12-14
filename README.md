@@ -48,7 +48,10 @@ Import per module from `@suki-suki-club/link-like-ui/<Family>/<Component>`.
 The playground (`pnpm run play`) catalogs every component with examples.
 
 - Home: `Home/Layout` (HomeScreen, menu sheet, banners, tiles;
-  `clockVariant="stacked"` for the measured vertical home clock), `Home/Dock`
+  `clockVariant="stacked"` for the measured vertical home clock;
+  opt-in `stickerContent` layer for home custom pieces), `Home/Dock`,
+  `Home/Sticker` (sticker / card piece / data piece with measured
+  selection frame and corner handles)
 - System: `System/Avatar`, `System/Badge`, `System/Button`, `System/Card`,
   `System/CasualButton`, `System/CasualModal`, `System/ChannelTabBar`,
   `System/Form`, `System/GridMenu`, `System/Icon`,
