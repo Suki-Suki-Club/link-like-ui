@@ -47,11 +47,14 @@ import { UNITS, UNIT_ROSTERS } from "@suki-suki-club/link-like-ui/Data/Units";
 Import per module from `@suki-suki-club/link-like-ui/<Family>/<Component>`.
 The playground (`pnpm run play`) catalogs every component with examples.
 
-- Home: `Home/Layout` (HomeScreen, menu sheet, banners, tiles), `Home/Dock`
+- Home: `Home/Layout` (HomeScreen, menu sheet, banners, tiles;
+  `clockVariant="stacked"` for the measured vertical home clock), `Home/Dock`
 - System: `System/Avatar`, `System/Badge`, `System/Button`, `System/Card`,
   `System/CasualButton`, `System/CasualModal`, `System/ChannelTabBar`,
-  `System/Form`, `System/GridMenu`, `System/Icon`, `System/IdolCard`,
-  `System/List`, `System/Loading`, `System/ModalTab`, `System/PageHeader`,
+  `System/Form`, `System/GridMenu`, `System/Icon`,
+  `System/IdolCard` (with `IdolCardFormation`),
+  `System/List` (with `ListRowCard`, `ListExchangeRowCard`, `ListNoticeCard`),
+  `System/Loading`, `System/ModalTab`, `System/PageHeader`,
   `System/Radio`, `System/Separator`, `System/Slider`,
   `System/StageMenuButton`, `System/StatPill`, `System/StatusHeader`, `System/StreamCard`
   (with `SectionHeading`), `System/SystemModal`, `System/Tab`,

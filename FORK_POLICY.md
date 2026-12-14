@@ -139,7 +139,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `b00806d`     | `feat/blooming-list-exchange-row` | Add ListExchangeRowCard (select-ticket exchange row) | Permanent |
 | `e864609`     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
 | `789503d`     | `feat/blooming-stacked-clock-variant` | Add measured `clockVariant="stacked"` home clock (default unchanged) | Permanent |
-| pending       | `fix/blooming-glass-and-channel-artwork` | Glass alpha 28%; ChannelTabBar circular artwork + measured dot | Permanent |
+| `c7258b6`     | `fix/blooming-glass-and-channel-artwork` | Glass alpha 28%; ChannelTabBar circular artwork + measured dot | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
