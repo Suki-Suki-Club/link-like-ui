@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.18.1
+
+### Patch Changes
+
+- [#63](https://github.com/Suki-Suki-Club/link-like-ui/pull/63) [`ff32d9b`](https://github.com/Suki-Suki-Club/link-like-ui/commit/ff32d9be177ea9cbe52906fdd5c951f9613b9c1b) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - ListActionButton now renders cursor-pointer, matching ListExchangeButton/ListBottomButton and the consumer rows it replaced.
+
 ## 0.18.0
 
 ### Minor Changes
