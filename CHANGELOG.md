@@ -1,5 +1,17 @@
 # @suki-suki-club/link-like-ui
 
+## 0.6.0
+
+### Minor Changes
+
+- [#16](https://github.com/Suki-Suki-Club/link-like-ui/pull/16) [`1fbef8c`](https://github.com/Suki-Suki-Club/link-like-ui/commit/1fbef8c2c515f0dc66423d779d30753a9daabbb2) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add StatusHeader, StreamCard with SectionHeading, and ChannelTabBar components traced from the original Connect feed and status bar, with playground catalog entries.
+
+- [#18](https://github.com/Suki-Suki-Club/link-like-ui/pull/18) [`f620538`](https://github.com/Suki-Suki-Club/link-like-ui/commit/f620538f1cfb5264c47c0ab80a9b64fe313b7b2b) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add StageMenuButton with StageMenu staircase stack and IdolCard rarity frame, plus stage/live/notification theme tokens sampled from reference frames. Playground catalog entries included.
+
+### Patch Changes
+
+- [#19](https://github.com/Suki-Suki-Club/link-like-ui/pull/19) [`7204522`](https://github.com/Suki-Suki-Club/link-like-ui/commit/7204522da45c51ed6cd9aa46618c79fef22a2484) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Measured fidelity pass from reference frames: system gradient/text/page background tokens sampled from video, glass surface white 36% to 22%, menu sheet width/gap/radius and tile grid gap/label size, dock radius/divider, solid notification dot color, and Connect component sizing (section heading, LIVE badge, channel artwork/dot, status pill, page header).
+
 ## 0.5.1
 
 ### Patch Changes
