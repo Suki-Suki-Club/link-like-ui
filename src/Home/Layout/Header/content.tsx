@@ -11,15 +11,18 @@ import {
 } from "./structure";
 import type { LayoutBatteryState } from "./useBatteryState";
 
+export type LayoutClockVariant = "default" | "stacked";
+
 interface ClockDigitRowProps {
 	value: string;
+	variant: LayoutClockVariant;
 }
 
 const clockTextClassName = tv({
 	base: '[font-family:"Poppins","Segoe_UI",sans-serif] [text-shadow:0_0_6px_color-mix(in_srgb,var(--color-ll-gray)_40%,transparent)]',
 });
 
-function ClockDigitRow({ value }: ClockDigitRowProps) {
+function ClockDigitRow({ value, variant }: ClockDigitRowProps) {
 	const digitEntries = [
 		{ key: "tens", value: value[0] ?? "" },
 		{ key: "ones", value: value[1] ?? "" },
@@ -31,7 +34,10 @@ function ClockDigitRow({ value }: ClockDigitRowProps) {
 				<span
 					key={digitEntry.key}
 					className={cn(
-						"flex h-[6.2rem] items-center justify-center text-[7.5rem] leading-none font-extralight text-ll-white",
+						"flex items-center justify-center leading-none font-extralight text-ll-white",
+						variant === "stacked"
+							? "h-[6.9rem] text-[8rem]"
+							: "h-[6.2rem] text-[7.5rem]",
 						clockTextClassName(),
 					)}
 				>
@@ -90,6 +96,7 @@ interface HomeLayoutHeaderProps {
 	battery: LayoutBatteryState;
 	centerContent?: ReactNode;
 	clock: LayoutClockState;
+	clockVariant?: LayoutClockVariant;
 	hideClock?: boolean;
 	rightContent?: ReactNode;
 }
@@ -98,6 +105,7 @@ export function HomeLayoutHeader({
 	battery,
 	centerContent,
 	clock,
+	clockVariant = "default",
 	hideClock = false,
 	rightContent,
 }: HomeLayoutHeaderProps) {
@@ -122,15 +130,26 @@ export function HomeLayoutHeader({
 				) : null}
 			</LayoutHeader>
 			{hideClock ? null : (
-				<LayoutClock>
-					<div className="w-36">
-						<ClockDigitRow value={clock.hours} />
-						<div className="mt-2">
-							<ClockDigitRow value={clock.minutes} />
+				<LayoutClock
+					{...(clockVariant === "stacked"
+						? { className: "right-[1.55rem]" }
+						: {})}
+				>
+					<div
+						className={
+							clockVariant === "stacked"
+								? "flex w-30 flex-col items-center"
+								: "w-36"
+						}
+					>
+						<ClockDigitRow value={clock.hours} variant={clockVariant} />
+						<div className={clockVariant === "stacked" ? "" : "mt-2"}>
+							<ClockDigitRow value={clock.minutes} variant={clockVariant} />
 						</div>
 						<p
 							className={cn(
-								"mt-2 block w-full text-center text-[1.44rem] leading-none font-normal tracking-[0.12em] text-ll-white/78",
+								"mt-2 block text-center text-[1.44rem] leading-none font-normal tracking-[0.12em] whitespace-nowrap text-ll-white/78",
+								clockVariant === "stacked" ? "w-[8.6rem]" : "w-full",
 								clockTextClassName(),
 							)}
 						>
