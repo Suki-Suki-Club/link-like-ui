@@ -6,8 +6,8 @@ type SystemModalHeadingTone = "gradient" | "label";
 type SystemModalHeadingLayout = "chip" | "bar";
 
 const headingSizeClassMap: Record<SystemModalHeadingSize, string> = {
-	default: "h-7 min-w-50 px-5 text-[1rem]",
-	compact: "h-[1.4rem] min-w-38 px-5 text-[0.95rem]",
+	default: "h-[1.36rem] min-w-[7.3rem] px-5 text-[0.82rem]",
+	compact: "h-[1.15rem] min-w-[6rem] px-3.5 text-[0.78rem]",
 };
 
 const headingToneClassMap: Record<SystemModalHeadingTone, string> = {
@@ -24,7 +24,7 @@ export function SystemModalHeading({
 	className,
 	layout = "chip",
 	size = "default",
-	tone = "gradient",
+	tone = "label",
 	withoutTopMargin = false,
 	...props
 }: HTMLAttributes<HTMLDivElement> & {
