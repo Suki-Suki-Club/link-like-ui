@@ -15,6 +15,8 @@ import {
 
 export interface StatusHeaderProps {
 	addCurrencyLabel?: string;
+	/** When set, the profile pill shows an announcement instead of Fan Lv. / name. */
+	announcement?: string;
 	className?: string;
 	currency: string;
 	fanLevel: string;
@@ -46,6 +48,23 @@ function ProfileGlyph() {
 	);
 }
 
+function AnnouncementGlyph() {
+	return (
+		<svg
+			aria-hidden="true"
+			className="h-5 w-5"
+			fill="none"
+			stroke="currentColor"
+			strokeLinejoin="round"
+			strokeWidth="1.7"
+			viewBox="0 0 24 24"
+		>
+			<path d="M4 10v4h3l7 5V5l-7 5H4z" />
+			<path d="M17.5 9.5a4 4 0 0 1 0 5" strokeLinecap="round" />
+		</svg>
+	);
+}
+
 function CurrencyGlyph() {
 	return (
 		<svg
@@ -65,6 +84,7 @@ function CurrencyGlyph() {
 
 export function StatusHeader({
 	addCurrencyLabel = "Add currency",
+	announcement,
 	className,
 	currency,
 	fanLevel,
@@ -91,17 +111,27 @@ export function StatusHeader({
 			</StatusHeaderSide>
 			<StatusHeaderPill onClick={onProfile}>
 				<StatusHeaderPillIcon>
-					<ProfileGlyph />
+					{announcement ? <AnnouncementGlyph /> : <ProfileGlyph />}
 				</StatusHeaderPillIcon>
-				<StatusHeaderField className="shrink-0">
-					<StatusHeaderFieldLabel>{fanLevelLabel}</StatusHeaderFieldLabel>
-					<StatusHeaderFieldValue>{fanLevel}</StatusHeaderFieldValue>
-				</StatusHeaderField>
-				<StatusHeaderDivider />
-				<StatusHeaderField>
-					<StatusHeaderFieldLabel>{nameLabel}</StatusHeaderFieldLabel>
-					<StatusHeaderFieldValue>{name}</StatusHeaderFieldValue>
-				</StatusHeaderField>
+				{announcement ? (
+					<StatusHeaderField>
+						<StatusHeaderFieldValue className="text-[0.82rem]">
+							{announcement}
+						</StatusHeaderFieldValue>
+					</StatusHeaderField>
+				) : (
+					<>
+						<StatusHeaderField className="shrink-0">
+							<StatusHeaderFieldLabel>{fanLevelLabel}</StatusHeaderFieldLabel>
+							<StatusHeaderFieldValue>{fanLevel}</StatusHeaderFieldValue>
+						</StatusHeaderField>
+						<StatusHeaderDivider />
+						<StatusHeaderField>
+							<StatusHeaderFieldLabel>{nameLabel}</StatusHeaderFieldLabel>
+							<StatusHeaderFieldValue>{name}</StatusHeaderFieldValue>
+						</StatusHeaderField>
+					</>
+				)}
 			</StatusHeaderPill>
 			<StatusHeaderSide className="items-end">
 				<StatusHeaderCurrency>

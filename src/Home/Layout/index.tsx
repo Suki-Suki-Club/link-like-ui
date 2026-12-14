@@ -11,3 +11,4 @@ export {
 	type LayoutTileDefinition,
 	type LayoutVariant,
 } from "./content";
+export { LayoutRoundButton } from "./Header/structure";
