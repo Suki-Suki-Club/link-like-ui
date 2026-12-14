@@ -73,10 +73,22 @@ async function main() {
 }
 
 function getTrackedTypeScriptFiles() {
-	const stdout = execFileSync("git", ["ls-files", "--", "*.ts", "*.tsx"], {
-		cwd: repoRoot,
-		encoding: "utf8",
-	});
+	const stdout = execFileSync(
+		"git",
+		[
+			"ls-files",
+			"--cached",
+			"--others",
+			"--exclude-standard",
+			"--",
+			"*.ts",
+			"*.tsx",
+		],
+		{
+			cwd: repoRoot,
+			encoding: "utf8",
+		},
+	);
 
 	return stdout
 		.split(/\r?\n/)
@@ -211,9 +223,21 @@ function maybeAddReplacement(node, sourceFile, designSystem, replacements) {
 		return;
 	}
 
+	const start = node.getStart(sourceFile);
+	const end = node.getEnd();
+	// The same literal can be reached twice (JSX attribute recursion and
+	// the cn()/tv() call handler). Applying a replacement twice shifts
+	// offsets and corrupts the following source, so dedupe by range.
+	if (
+		replacements.some(
+			(replacement) => replacement.start === start && replacement.end === end,
+		)
+	) {
+		return;
+	}
 	replacements.push({
-		start: node.getStart(sourceFile),
-		end: node.getEnd(),
+		start,
+		end,
 		text: JSON.stringify(canonicalValue),
 	});
 }
