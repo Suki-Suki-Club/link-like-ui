@@ -181,3 +181,60 @@ export function IdolCardFormation({
 		</IdolCardFormationPanel>
 	);
 }
+
+export interface IdolCardFormationFreeProps {
+	className?: string;
+	/** Center label, "FREE" on the reference screen. */
+	label?: string;
+	/** Club logo artwork supplied by the consumer, shown in the top half. */
+	logo?: ReactNode;
+	side?: IdolCardFormationSlotData;
+	side2?: IdolCardFormationSlotData;
+}
+
+/**
+ * Empty FREE formation panel traced from the deck screen: gray panel
+ * (#cdcdcd), logo in the top half, FREE label, and two SIDE cards along
+ * the bottom (the 103rd-generation layout keeps two side slots).
+ */
+export function IdolCardFormationFree({
+	className,
+	label = "FREE",
+	logo,
+	side,
+	side2,
+}: IdolCardFormationFreeProps) {
+	return (
+		<IdolCardFormationPanel
+			aria-label={label}
+			className={className}
+			panelColor="var(--color-ll-formation-free)"
+		>
+			{logo ? (
+				<span className="absolute top-[6%] right-[8%] left-[8%] flex h-[30%] items-center justify-center text-ll-true-white [&_svg]:h-full [&_svg]:w-full">
+					{logo}
+				</span>
+			) : null}
+			<span className="absolute top-[44%] right-0 left-0 text-center text-[0.72rem] leading-none font-extrabold tracking-[0.18em] text-ll-true-white">
+				{label}
+			</span>
+			<IdolCardFormationVerticalLabel className="bottom-[10%] left-[1%]">
+				SIDE
+			</IdolCardFormationVerticalLabel>
+			<IdolCardFormationSlot className="bottom-[3%] left-[7%] w-[41%]">
+				{side ? (
+					<FormationSlotArtwork slot={side} />
+				) : (
+					<IdolCardFormationEmptySlot />
+				)}
+			</IdolCardFormationSlot>
+			<IdolCardFormationSlot className="right-[3%] bottom-[3%] w-[41%]">
+				{side2 ? (
+					<FormationSlotArtwork slot={side2} />
+				) : (
+					<IdolCardFormationEmptySlot />
+				)}
+			</IdolCardFormationSlot>
+		</IdolCardFormationPanel>
+	);
+}
