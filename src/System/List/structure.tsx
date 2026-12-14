@@ -179,3 +179,63 @@ export function ListDetailImage({
 		</div>
 	);
 }
+
+export function ListRowIcon({
+	className,
+	...props
+}: HTMLAttributes<HTMLDivElement>) {
+	return (
+		<div
+			className={cn(
+				"grid h-[4.35rem] w-[4.35rem] shrink-0 place-items-center overflow-hidden rounded-full border border-ll-avatar-border bg-ll-modal-content-gray text-ll-label",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListRowTitle({
+	className,
+	...props
+}: HTMLAttributes<HTMLHeadingElement>) {
+	return (
+		<h3
+			className={cn(
+				"ll-font-ja truncate text-[0.84rem] leading-tight font-semibold text-ll-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListRowDescription({
+	className,
+	...props
+}: HTMLAttributes<HTMLParagraphElement>) {
+	return (
+		<p
+			className={cn(
+				"ll-font-ja text-[0.72rem] leading-[1.45] text-ll-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function ListRowMetaPill({
+	className,
+	...props
+}: HTMLAttributes<HTMLSpanElement>) {
+	return (
+		<span
+			className={cn(
+				"ll-font-ja inline-flex items-center gap-1.5 rounded-full bg-ll-tab-gray px-2 py-0.5 text-[0.66rem] leading-none text-ll-gray tabular-nums",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}

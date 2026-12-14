@@ -132,6 +132,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `c250b01`     | `feat/blooming-stage-and-idol-card` | Add StageMenuButton/StageMenu and IdolCard; stage/live/notification theme tokens sampled from frames | Permanent |
 | `3c08521`     | `fix/blooming-measured-fidelity` | Measured fidelity pass: theme tokens, glass, sheet/tile/dock geometry, Connect component sizing | Permanent |
 | `39f179e`     | `chore/blooming-canonical-script-fix` | Dedupe tailwind-canonical replacements; scan untracked files too | Permanent |
+| _pending_     | `feat/blooming-list-row-card` | Add ListRowCard (present-box row) and Badge `new` variant | Permanent |
 | `e864609`     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
