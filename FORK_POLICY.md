@@ -123,16 +123,16 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | Merged commit | Branch                              | Purpose                                                          | Status    |
 | ------------- | ----------------------------------- | ---------------------------------------------------------------- | --------- |
 | `ecee0cc`     | `fix/home-layout-props-restore`     | Restore `children` / `sheetBottomContent` on `HomeLayout`        | Permanent |
-| _pending_     | `fix/blooming-home-render-performance` | Minute-boundary clock updates; glass backdrop blur 64px → 24px via `--ll-glass-blur` | Permanent |
+| `1ee758a`     | `fix/blooming-home-render-performance` | Minute-boundary clock updates; glass backdrop blur 64px → 24px via `--ll-glass-blur` | Permanent |
 | `00b6725`     | `fix/font-assets-extralight`        | Copy `Poppins-ExtraLight.ttf` to `dist/assets/fonts/`            | Permanent |
-| _pending_     | `chore/blooming-fork-policy-and-font-paths` | Emit `dist/styles.css` beside `dist/assets/` with `./assets/` font URLs; fix fork_repo name in this file | Permanent |
+| `58372b9`     | `chore/blooming-fork-policy-and-font-paths` | Emit `dist/styles.css` beside `dist/assets/` with `./assets/` font URLs; fix fork_repo name in this file | Permanent |
 | `c214f44`     | `feat/blooming-menu-auto-close-and-back-override` | Auto-close menu on tile select; add `onBack` prop on `Layout` for parent-controlled back (browser back, etc.) | Permanent |
-| _pending_     | `feat/blooming-home-button-closes-menu` | Dock home button auto-closes menu before invoking `homeAction.onClick` | Permanent |
-| _pending_     | `feat/blooming-connect-components` | Add StatusHeader, StreamCard/SectionHeading, ChannelTabBar traced from reference frames | Permanent |
-| _pending_     | `feat/blooming-stage-and-idol-card` | Add StageMenuButton/StageMenu and IdolCard; stage/live/notification theme tokens sampled from frames | Permanent |
-| _pending_     | `fix/blooming-measured-fidelity` | Measured fidelity pass: theme tokens, glass, sheet/tile/dock geometry, Connect component sizing | Permanent |
-| _pending_     | `chore/blooming-canonical-script-fix` | Dedupe tailwind-canonical replacements; scan untracked files too | Permanent |
-| _pending_     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
+| `9d37e85`     | `feat/blooming-home-button-closes-menu` | Dock home button auto-closes menu before invoking `homeAction.onClick` | Permanent |
+| `e7f73e1`     | `feat/blooming-connect-components` | Add StatusHeader, StreamCard/SectionHeading, ChannelTabBar traced from reference frames | Permanent |
+| `c250b01`     | `feat/blooming-stage-and-idol-card` | Add StageMenuButton/StageMenu and IdolCard; stage/live/notification theme tokens sampled from frames | Permanent |
+| `3c08521`     | `fix/blooming-measured-fidelity` | Measured fidelity pass: theme tokens, glass, sheet/tile/dock geometry, Connect component sizing | Permanent |
+| `39f179e`     | `chore/blooming-canonical-script-fix` | Dedupe tailwind-canonical replacements; scan untracked files too | Permanent |
+| `e864609`     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
