@@ -149,7 +149,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `f16cdb1`     | `feat/blooming-stage-info-song-select` | StageInfoPanel chips/reward circle and SongSelectBar/deck pills traced from frames | Permanent |
 | `a57e038`     | `feat/blooming-formation-present-chrome` | Add FormationStats band/mood/deck selector, List empty state + bottom action bar, PageHeader currency pill, StageTrapezoidButton, CostBubble alert variant traced from frames | Permanent |
 | `f7fa9f4` | `feat/blooming-consumer-extensions` | Consumer-driven extensions on measured tokens: GlassPill, Checkbox, ThumbnailGrid, StreamCard non-button/date-chip/title-action, SectionHeading small size, ListRowCard secondary action | Permanent |
-| pending | `feat/blooming-list-row-card-actions` | Consumer-driven ListRowCard action icon/aria-label, wrapping title, inline meta | Permanent |
+| `91164a3` | `feat/blooming-list-row-card-actions` | Consumer-driven ListRowCard action icon/aria-label, wrapping title, inline meta | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
