@@ -150,6 +150,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `a57e038`     | `feat/blooming-formation-present-chrome` | Add FormationStats band/mood/deck selector, List empty state + bottom action bar, PageHeader currency pill, StageTrapezoidButton, CostBubble alert variant traced from frames | Permanent |
 | `f7fa9f4` | `feat/blooming-consumer-extensions` | Consumer-driven extensions on measured tokens: GlassPill, Checkbox, ThumbnailGrid, StreamCard non-button/date-chip/title-action, SectionHeading small size, ListRowCard secondary action | Permanent |
 | `91164a3` | `feat/blooming-list-row-card-actions` | Consumer-driven ListRowCard action icon/aria-label, wrapping title, inline meta | Permanent |
+| pending | `fix/blooming-list-action-cursor` | ListActionButton cursor-pointer parity with sibling list buttons | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
