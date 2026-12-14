@@ -13,6 +13,9 @@ import { ButtonCatalog } from "./system/ButtonCatalog";
 import { CasualButtonCatalog } from "./system/CasualButtonCatalog";
 import { CasualModalCatalog } from "./system/CasualModalCatalog";
 import { ChannelTabBarCatalog } from "./system/ChannelTabBarCatalog";
+import { CheckboxCatalog } from "./system/CheckboxCatalog";
+import { GlassPillCatalog } from "./system/GlassPillCatalog";
+import { ThumbnailGridCatalog } from "./system/ThumbnailGridCatalog";
 import { CardCatalog } from "./system/CardCatalog";
 import { FormCatalog } from "./system/FormCatalog";
 import { FormationStatsCatalog } from "./system/FormationStatsCatalog";
@@ -271,6 +274,27 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Formation Stats",
 		category: "System",
 		Page: FormationStatsCatalog,
+	},
+	{
+		slug: "glass-pill",
+		path: "/system/glass-pill",
+		title: "Glass Pill",
+		category: "System",
+		Page: GlassPillCatalog,
+	},
+	{
+		slug: "checkbox",
+		path: "/system/checkbox",
+		title: "Checkbox",
+		category: "System",
+		Page: CheckboxCatalog,
+	},
+	{
+		slug: "thumbnail-grid",
+		path: "/system/thumbnail-grid",
+		title: "Thumbnail Grid",
+		category: "System",
+		Page: ThumbnailGridCatalog,
 	},
 	{
 		slug: "layout",

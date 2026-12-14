@@ -82,45 +82,68 @@ export interface ListRowCardProps
 		"children" | "title"
 	> {
 	actionLabel?: string;
-	description: string;
-	icon: ReactNode;
+	description?: ReactNode;
+	icon?: ReactNode;
+	/** Raw leading node (e.g. a Checkbox) instead of the circular icon. */
+	leading?: ReactNode;
 	meta?: string;
 	onAction?: (() => void) | undefined;
-	title: string;
+	/** Second action slot under the primary (consumer-driven extension). */
+	onSecondaryAction?: (() => void) | undefined;
+	secondaryActionLabel?: string;
+	title: ReactNode;
 }
 
 /**
  * Present-box style row: large circular icon, title, divider, description,
- * and a meta pill, with an optional action button on the right.
+ * and a meta pill, with an optional action button on the right and an
+ * optional secondary (outline) action under it.
  */
 export function ListRowCard({
 	actionLabel,
 	className,
 	description,
 	icon,
+	leading,
 	meta,
 	onAction,
+	onSecondaryAction,
+	secondaryActionLabel,
 	title,
 	...props
 }: ListRowCardProps) {
 	return (
 		<ListCard className={cn("p-3.5", className)} {...props}>
 			<div className="flex items-center gap-3.5">
-				<ListRowIcon>{icon}</ListRowIcon>
+				{leading}
+				{icon ? <ListRowIcon>{icon}</ListRowIcon> : null}
 				<div className="min-w-0 flex-1">
 					<ListRowTitle>{title}</ListRowTitle>
-					<Separator className="my-1.5" />
-					<ListRowDescription>{description}</ListRowDescription>
+					{description ? (
+						<>
+							<Separator className="my-1.5" />
+							<ListRowDescription>{description}</ListRowDescription>
+						</>
+					) : null}
 					{meta ? (
 						<div className="mt-1.5">
 							<ListRowMetaPill>{meta}</ListRowMetaPill>
 						</div>
 					) : null}
 				</div>
-				{actionLabel ? (
-					<ListActionButton className="shrink-0" onClick={onAction}>
-						{actionLabel}
-					</ListActionButton>
+				{actionLabel || secondaryActionLabel ? (
+					<div className="flex shrink-0 flex-col items-stretch gap-1.5">
+						{actionLabel ? (
+							<ListActionButton onClick={onAction}>
+								{actionLabel}
+							</ListActionButton>
+						) : null}
+						{secondaryActionLabel ? (
+							<ListActionButton tone="secondary" onClick={onSecondaryAction}>
+								{secondaryActionLabel}
+							</ListActionButton>
+						) : null}
+					</div>
 				) : null}
 			</div>
 		</ListCard>

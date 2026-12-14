@@ -7,9 +7,12 @@ export {
 export {
 	SectionHeadingMeta,
 	SectionHeadingRoot,
+	type SectionHeadingSize,
 	SectionHeadingTitle,
+	StreamCardDateChip,
 	StreamCardLiveBadge,
 	StreamCardRoot,
 	StreamCardThumbnail,
+	StreamCardThumbnailStatic,
 	StreamCardTitle,
 } from "./structure";

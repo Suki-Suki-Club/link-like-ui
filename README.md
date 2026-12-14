@@ -54,9 +54,12 @@ The playground (`pnpm run play`) catalogs every component with examples.
   selection frame and corner handles)
 - System: `System/Avatar`, `System/Badge`, `System/Button`, `System/Card`,
   `System/CasualButton`, `System/CasualModal`, `System/ChannelTabBar`,
+  `System/Checkbox`, `System/GlassPill`, `System/ThumbnailGrid`
+  (consumer-driven extensions on measured tokens, not traced originals),
   `System/Form`, `System/GridMenu`, `System/Icon`,
   `System/IdolCard` (with `IdolCardFormation`, formation grid / FREE panel),
-  `System/List` (with `ListRowCard`, `ListExchangeRowCard`, `ListNoticeCard`,
+  `System/List` (with `ListRowCard` incl. secondary action slot,
+  `ListExchangeRowCard`, `ListNoticeCard`,
   `ListEmptyState`, `ListBottomActionBar`),
   `System/Loading`, `System/ModalTab`, `System/PageHeader` (with shop
   `PageHeaderLogoBand` / `PageHeaderNoticeBand` / `PageHeaderCurrencyPill`),
@@ -64,7 +67,8 @@ The playground (`pnpm run play`) catalogs every component with examples.
   `System/FormationStats` (deck selector, stats band, mood pills), `System/Radio`,
   `System/Separator`, `System/Slider`,
   `System/StageMenuButton` (with `StageTrapezoidButton`), `System/StageChrome` (title / play-point half pills), `System/StageInfoPanel` (label / dot-meter chips, reward circle), `System/SongSelectBar` (empty-state song selector, deck pills), `System/AreaSelectTicket`, `System/StatPill`, `System/StatusHeader`, `System/StreamCard`
-  (with `SectionHeading`), `System/SystemModal`, `System/Tab`,
+  (with `SectionHeading` incl. small size; non-button thumbnail +
+  date chip variant), `System/SystemModal`, `System/Tab`,
   `System/Table`, `System/TapEffect`, `System/Toggle`
 - Data: `Data/Members`, `Data/Generations`, `Data/Units`
 

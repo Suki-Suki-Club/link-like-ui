@@ -15,6 +15,9 @@ const listLabelVariants = tv({
 		tone: {
 			heading: "bg-ll-pink text-ll-white",
 			action: "ll-bg-system-gradient text-ll-white",
+			// Consumer-driven extension: outline counterpart of the
+			// gradient action pill, derived from the same label geometry.
+			secondary: "bg-ll-white text-ll-label ring-1 ring-inset ring-ll-label/60",
 		},
 	},
 });
@@ -116,13 +119,16 @@ export function ListCardText({
 
 export function ListActionButton({
 	className,
+	tone = "action",
 	type,
 	...props
-}: ButtonHTMLAttributes<HTMLButtonElement>) {
+}: ButtonHTMLAttributes<HTMLButtonElement> & {
+	tone?: "action" | "secondary";
+}) {
 	return (
 		<button
 			type={type ?? "button"}
-			className={cn(listLabelVariants({ tone: "action" }), className)}
+			className={cn(listLabelVariants({ tone }), className)}
 			{...props}
 		/>
 	);
