@@ -146,6 +146,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `d0fd4bc`     | `chore/blooming-visual-regression` | Playground catalog visual-regression script + committed baselines (no package behavior change) | Permanent |
 | `9a0ca6d`     | `feat/blooming-quantity-stepper` | Add QuantityStepper + CostBubble traced from the skip-dialog frame | Permanent |
 | `4d79d8c`     | `feat/blooming-formation-grid-stage-chrome` | Formation grid/FREE panel, StageChrome half pills, AreaSelectTicket traced from frames | Permanent |
+| pending       | `feat/blooming-stage-info-song-select` | StageInfoPanel chips/reward circle and SongSelectBar/deck pills traced from frames | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 

@@ -61,7 +61,7 @@ The playground (`pnpm run play`) catalogs every component with examples.
   `PageHeaderLogoBand` / `PageHeaderNoticeBand`),
   `System/QuantityStepper`, `System/CostBubble`, `System/Radio`,
   `System/Separator`, `System/Slider`,
-  `System/StageMenuButton`, `System/StageChrome` (title / play-point half pills), `System/AreaSelectTicket`, `System/StatPill`, `System/StatusHeader`, `System/StreamCard`
+  `System/StageMenuButton`, `System/StageChrome` (title / play-point half pills), `System/StageInfoPanel` (label / dot-meter chips, reward circle), `System/SongSelectBar` (empty-state song selector, deck pills), `System/AreaSelectTicket`, `System/StatPill`, `System/StatusHeader`, `System/StreamCard`
   (with `SectionHeading`), `System/SystemModal`, `System/Tab`,
   `System/Table`, `System/TapEffect`, `System/Toggle`
 - Data: `Data/Members`, `Data/Generations`, `Data/Units`
