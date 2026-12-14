@@ -1,4 +1,5 @@
 import {
+	ListExchangeRowCard,
 	ListItems,
 	ListNoticeCard,
 	ListRoot,
@@ -21,6 +22,11 @@ const notices = [
 		text: "Another notice item for the list.",
 	},
 ];
+
+const thumbnail = (from: string, to: string) =>
+	`data:image/svg+xml;utf8,${encodeURIComponent(
+		`<svg xmlns="http://www.w3.org/2000/svg" width="200" height="280"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${from}"/><stop offset="1" stop-color="${to}"/></linearGradient></defs><rect width="200" height="280" fill="url(#g)"/><circle cx="100" cy="105" r="48" fill="#ffffff" opacity="0.4"/></svg>`,
+	)}`;
 
 export function ListCatalog() {
 	return (
@@ -89,6 +95,36 @@ export function ListCatalog() {
 							}
 							meta="No expiry"
 							title="Sample crystal"
+						/>
+					</ListItems>
+				</div>
+			</VariantBlock>
+
+			<VariantBlock
+				label="Exchange row (select-ticket style)"
+				code={`import { ListExchangeRowCard } from "@suki-suki-club/link-like-ui/System/List";\n\n<ListExchangeRowCard\n  thumbnailSrc={src}\n  thumbnailAlt=""\n  apLabel="5"\n  title="Sample Card"\n  meta="UR Sample Member"\n  statusLabel="Not owned"\n  detailLabel="Detail"\n  actionLabel="Exchange"\n/>`}
+			>
+				<div className="w-97.5 max-w-full bg-ll-page-bg p-3">
+					<ListItems>
+						<ListExchangeRowCard
+							actionLabel="Exchange"
+							apLabel="5"
+							detailLabel="Detail"
+							meta="UR Sample Member A"
+							statusLabel="Not owned"
+							thumbnailAlt=""
+							thumbnailSrc={thumbnail("#efc94a", "#ee8543")}
+							title="Sample Card A"
+						/>
+						<ListExchangeRowCard
+							actionLabel="Exchange"
+							apLabel="3"
+							detailLabel="Detail"
+							meta="UR Sample Member B"
+							statusLabel="Not owned"
+							thumbnailAlt=""
+							thumbnailSrc={thumbnail("#65defc", "#938aff")}
+							title="Sample Card B"
 						/>
 					</ListItems>
 				</div>

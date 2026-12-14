@@ -8,6 +8,11 @@ import {
 	ListCardHeading,
 	ListCardMeta,
 	ListCardText,
+	ListExchangeButton,
+	ListExchangeMeta,
+	ListExchangeStatusPill,
+	ListExchangeThumbnail,
+	ListExchangeTitle,
 	ListRowDescription,
 	ListRowIcon,
 	ListRowMetaPill,
@@ -114,6 +119,86 @@ export function ListRowCard({
 						{actionLabel}
 					</ListActionButton>
 				) : null}
+			</div>
+		</ListCard>
+	);
+}
+
+export interface ListExchangeRowCardProps
+	extends Omit<
+		ComponentPropsWithoutRef<typeof ListCard>,
+		"children" | "title"
+	> {
+	actionLabel?: string;
+	apLabel?: string;
+	detailLabel?: string;
+	/** Rarity / type / owner line under the title. */
+	meta?: ReactNode;
+	onAction?: (() => void) | undefined;
+	onDetail?: (() => void) | undefined;
+	statusLabel?: string;
+	thumbnailAlt: string;
+	thumbnailSrc: string;
+	title: string;
+}
+
+/**
+ * Exchange-shop row traced from the official select-ticket exchange
+ * screen: card thumbnail with AP label, blue title, rarity/meta line,
+ * status pill, and gradient detail/action buttons at the bottom right.
+ */
+export function ListExchangeRowCard({
+	actionLabel,
+	apLabel,
+	className,
+	detailLabel,
+	meta,
+	onAction,
+	onDetail,
+	statusLabel,
+	thumbnailAlt,
+	thumbnailSrc,
+	title,
+	...props
+}: ListExchangeRowCardProps) {
+	return (
+		<ListCard className={cn("p-3", className)} {...props}>
+			<div className="flex gap-3">
+				<ListExchangeThumbnail>
+					<img
+						alt={thumbnailAlt}
+						className="block h-full w-full object-cover"
+						src={thumbnailSrc}
+					/>
+					{apLabel ? (
+						<span className="absolute top-0 left-0 bg-ll-card-frame/72 px-1 py-0.5 text-[0.62rem] leading-none font-extrabold text-ll-true-white tabular-nums">
+							{apLabel}
+						</span>
+					) : null}
+				</ListExchangeThumbnail>
+				<div className="flex min-w-0 flex-1 flex-col">
+					<ListExchangeTitle>{title}</ListExchangeTitle>
+					{meta ? <ListExchangeMeta>{meta}</ListExchangeMeta> : null}
+					<div className="mt-auto flex flex-col items-end gap-1 pt-2">
+						{statusLabel ? (
+							<ListExchangeStatusPill>{statusLabel}</ListExchangeStatusPill>
+						) : null}
+						{detailLabel || actionLabel ? (
+							<div className="flex gap-1.5">
+								{detailLabel ? (
+									<ListExchangeButton onClick={onDetail}>
+										{detailLabel}
+									</ListExchangeButton>
+								) : null}
+								{actionLabel ? (
+									<ListExchangeButton onClick={onAction}>
+										{actionLabel}
+									</ListExchangeButton>
+								) : null}
+							</div>
+						) : null}
+					</div>
+				</div>
 			</div>
 		</ListCard>
 	);
