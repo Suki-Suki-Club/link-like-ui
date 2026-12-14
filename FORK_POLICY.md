@@ -130,6 +130,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | _pending_     | `feat/blooming-home-button-closes-menu` | Dock home button auto-closes menu before invoking `homeAction.onClick` | Permanent |
 | _pending_     | `feat/blooming-connect-components` | Add StatusHeader, StreamCard/SectionHeading, ChannelTabBar traced from reference frames | Permanent |
 | _pending_     | `feat/blooming-stage-and-idol-card` | Add StageMenuButton/StageMenu and IdolCard; stage/live/notification theme tokens sampled from frames | Permanent |
+| _pending_     | `fix/blooming-measured-fidelity` | Measured fidelity pass: theme tokens, glass, sheet/tile/dock geometry, Connect component sizing | Permanent |
 | _pending_     | `fix/blooming-video-background-poster` | Add `poster` / `preload` props to the home custom video background (default preload `auto`) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)

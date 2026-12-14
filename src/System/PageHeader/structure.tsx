@@ -10,7 +10,7 @@ export function PageHeader({
 	return (
 		<PageHeaderBase
 			className={cn(
-				"relative flex w-full items-center bg-linear-to-r from-ll-system-left to-ll-system-right px-4 py-2.5",
+				"relative flex w-full items-center bg-linear-to-r from-ll-system-left to-ll-system-right px-3.5 py-2",
 				className,
 			)}
 			{...props}
@@ -38,7 +38,7 @@ export function PageHeaderTitle({
 	return (
 		<h1
 			className={cn(
-				"relative z-1 text-[1rem] font-bold tracking-[0.08em] text-ll-white",
+				"relative z-1 text-[0.92rem] font-bold tracking-[0.08em] text-ll-white",
 				className,
 			)}
 			{...props}

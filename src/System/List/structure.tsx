@@ -106,7 +106,7 @@ export function ListCardText({
 	return (
 		<p
 			className={cn(
-				"ll-font-ja text-[0.9rem] leading-[1.4] text-ll-gray",
+				"ll-font-ja text-[0.82rem] leading-[1.4] text-ll-gray",
 				className,
 			)}
 			{...props}

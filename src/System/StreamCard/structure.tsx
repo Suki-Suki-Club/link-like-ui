@@ -13,7 +13,7 @@ export function SectionHeadingRoot({
 	return (
 		<SectionHeadingBase
 			className={cn(
-				"ll-font-ja flex w-full items-baseline justify-between gap-3 bg-ll-white px-3 pt-2.5 pb-1.5 text-ll-gray",
+				"ll-font-ja flex w-full items-baseline justify-between gap-3 bg-ll-white px-3.5 pt-4 pb-2.5 text-ll-gray",
 				className,
 			)}
 			{...props}
@@ -28,7 +28,7 @@ export function SectionHeadingTitle({
 	return (
 		<h2
 			className={cn(
-				"flex items-center gap-1.5 text-[1.02rem] leading-none font-semibold tracking-[0.01em]",
+				"flex items-center gap-1.5 text-[1.3rem] leading-none font-semibold tracking-[0.01em]",
 				className,
 			)}
 			{...props}
@@ -43,7 +43,7 @@ export function SectionHeadingMeta({
 	return (
 		<span
 			className={cn(
-				"shrink-0 text-[0.68rem] leading-none font-normal text-ll-gray/85 tabular-nums",
+				"shrink-0 text-[0.82rem] leading-none font-normal text-ll-gray/85 tabular-nums",
 				className,
 			)}
 			{...props}
@@ -85,7 +85,7 @@ export function StreamCardLiveBadge({
 	return (
 		<span
 			className={cn(
-				"absolute top-2 right-2 inline-flex items-center gap-1 rounded-full bg-ll-badge-red px-2 py-0.5 text-[0.62rem] leading-none font-bold tracking-[0.08em] text-ll-white",
+				"absolute top-2.5 right-3 inline-flex items-center gap-1 rounded-full bg-ll-live px-3 py-1 text-[0.72rem] leading-none font-bold tracking-[0.08em] text-ll-white",
 				className,
 			)}
 			{...props}
@@ -100,7 +100,7 @@ export function StreamCardTitle({
 	return (
 		<h3
 			className={cn(
-				"px-3 py-2 text-[0.86rem] leading-[1.35] font-normal text-ll-gray",
+				"px-3.5 py-2.5 text-[1rem] leading-[1.35] font-normal text-ll-gray",
 				className,
 			)}
 			{...props}
