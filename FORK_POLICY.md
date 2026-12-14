@@ -151,6 +151,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `f7fa9f4` | `feat/blooming-consumer-extensions` | Consumer-driven extensions on measured tokens: GlassPill, Checkbox, ThumbnailGrid, StreamCard non-button/date-chip/title-action, SectionHeading small size, ListRowCard secondary action | Permanent |
 | `91164a3` | `feat/blooming-list-row-card-actions` | Consumer-driven ListRowCard action icon/aria-label, wrapping title, inline meta | Permanent |
 | `114311b` | `fix/blooming-list-action-cursor` | ListActionButton cursor-pointer parity with sibling list buttons | Permanent |
+| pending | `chore/blooming-readme-exports` | README: note composed/primitive sub-exports per module (docs only) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 

@@ -46,6 +46,13 @@ import { UNITS, UNIT_ROSTERS } from "@suki-suki-club/link-like-ui/Data/Units";
 
 Import per module from `@suki-suki-club/link-like-ui/<Family>/<Component>`.
 The playground (`pnpm run play`) catalogs every component with examples.
+Each module also exports its composed pieces and primitives (for example
+`MeterPill` from `System/StatPill`, `ScreenTitlePill` / `PlayPointPill`
+from `System/StageChrome`, `StageLabelChip` / `StageMeterChip` /
+`RewardIconCircle` from `System/StageInfoPanel`, `DeckSelectorPill` from
+`System/SongSelectBar`, `CheckboxField` from `System/Checkbox`,
+`ListActionButton` from `System/List`, `LayoutRoundButton` from
+`Home/Layout`); see each module's `index.tsx` for the full export list.
 
 - Home: `Home/Layout` (HomeScreen, menu sheet, banners, tiles;
   `clockVariant="stacked"` for the measured vertical home clock;
