@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.14.0
+
+### Minor Changes
+
+- [#48](https://github.com/Suki-Suki-Club/link-like-ui/pull/48) [`da93234`](https://github.com/Suki-Suki-Club/link-like-ui/commit/da932346ba49c2b6319074cb0914820acfe07976) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add formation grid and FREE panel to IdolCard (with measured panel aspect), StageChrome screen-title and play-point half pills, and AreaSelectTicket, all traced from reference frames.
+
 ## 0.13.0
 
 ### Minor Changes
