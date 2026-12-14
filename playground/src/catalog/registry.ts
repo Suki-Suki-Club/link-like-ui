@@ -4,6 +4,7 @@ import { MembersCatalog } from "./data/MembersCatalog";
 import { UnitsCatalog } from "./data/UnitsCatalog";
 import { IconsCatalog } from "./icons/IconsCatalog";
 import { HomeDockCatalog } from "./layout/HomeDockCatalog";
+import { HomeStickerCatalog } from "./layout/HomeStickerCatalog";
 import { LayoutCatalog } from "./layout/LayoutCatalog";
 import { AvatarCatalog } from "./system/AvatarCatalog";
 import { BadgeCatalog } from "./system/BadgeCatalog";
@@ -236,6 +237,13 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Home Dock",
 		category: "Layout",
 		Page: HomeDockCatalog,
+	},
+	{
+		slug: "home-sticker",
+		path: "/home-sticker",
+		title: "Home Sticker",
+		category: "Layout",
+		Page: HomeStickerCatalog,
 	},
 	{
 		slug: "members",

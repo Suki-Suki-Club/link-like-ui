@@ -90,6 +90,26 @@ export function LayoutCustomBackground({
 	);
 }
 
+/**
+ * Home custom piece layer: above the wallpaper, below the clock, menu
+ * scrim/sheet, header, and dock. Clips pieces at the wallpaper area edge
+ * (below the header, above the dock) like the original custom canvas.
+ */
+export function LayoutStickerLayer({
+	className,
+	...props
+}: HTMLAttributes<HTMLDivElement>) {
+	return (
+		<div
+			className={cn(
+				"pointer-events-none absolute inset-x-0 top-[3.05rem] bottom-(--ll-home-dock-height) z-5 overflow-hidden",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
 export function LayoutScrim({
 	className,
 	...props
