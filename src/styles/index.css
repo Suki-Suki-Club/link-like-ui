@@ -153,7 +153,7 @@
 	.ll-glass-surface {
 		background-color: color-mix(
 			in srgb,
-			var(--color-ll-white) 22%,
+			var(--color-ll-white) 28%,
 			transparent
 		);
 		/* 64px (blur-3xl) over a moving video background is expensive to

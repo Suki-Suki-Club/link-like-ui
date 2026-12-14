@@ -69,7 +69,7 @@ export function ChannelTabBar({
 						<img
 							alt=""
 							className={cn(
-								"h-9 w-11 rounded-[0.65rem] object-cover",
+								"h-9 w-9 rounded-full object-cover",
 								channel.id === activeChannelId &&
 									"ring-2 ring-ll-label ring-offset-1",
 							)}
