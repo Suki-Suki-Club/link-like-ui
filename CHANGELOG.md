@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.10.0
+
+### Minor Changes
+
+- [#29](https://github.com/Suki-Suki-Club/link-like-ui/pull/29) [`ff022ce`](https://github.com/Suki-Suki-Club/link-like-ui/commit/ff022ce25b7695f1f86c75ac538fe0ea9f0b1094) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add ListExchangeRowCard, the exchange-shop row traced from the official select-ticket exchange screen: card thumbnail with AP label, blue title, rarity/meta line, status pill, and gradient detail/action buttons.
+
 ## 0.9.0
 
 ### Minor Changes
