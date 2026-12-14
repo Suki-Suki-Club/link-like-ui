@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.9.0
+
+### Minor Changes
+
+- [#27](https://github.com/Suki-Suki-Club/link-like-ui/pull/27) [`b9680c6`](https://github.com/Suki-Suki-Club/link-like-ui/commit/b9680c668a4d179e8b5ada2ef9ea9e5408d6e95b) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add IdolCardFormation, the formation-screen member panel traced from the reference deck screen: member-colored panel with chibi figure, name plate, MAIN/SIDE vertical labels, member symbol, and main/side card slots with AP labels and hatched empty states. Adds ll-card-frame and ll-slot-empty theme tokens.
+
 ## 0.8.0
 
 ### Minor Changes
