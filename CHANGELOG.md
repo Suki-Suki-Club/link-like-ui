@@ -1,5 +1,13 @@
 # @suki-suki-club/link-like-ui
 
+## 0.12.0
+
+### Minor Changes
+
+- [#39](https://github.com/Suki-Suki-Club/link-like-ui/pull/39) [`51e7b6c`](https://github.com/Suki-Suki-Club/link-like-ui/commit/51e7b6c53c7e33dff0f8ca8cc9c55a7bdb3c2472) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add `Home/Sticker`: home custom piece (sticker / card piece / data piece) positioned by center coordinates over a clipping layer, with the measured selection frame and corner handles (delete / scale / copy / rotate). `Home/Layout` gains an opt-in `stickerContent` layer above the wallpaper and below the clock, menu, header, and dock; unset keeps the home DOM unchanged.
+
+- [#41](https://github.com/Suki-Suki-Club/link-like-ui/pull/41) [`8fe77e8`](https://github.com/Suki-Suki-Club/link-like-ui/commit/8fe77e84756d13a447eba39e96c66c3347e815c7) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Measured fidelity for system chrome, from note.com modal/shop frames: SystemModal header height, title size, content radius, and heading chip shrink to measured values (heading tone defaults to the measured single-color label); prism band narrows to the measured 0.144 screen-width share in SystemModalHeader and PageHeader. Button radius, text size, dialog width, and disabled state (pale gradient instead of flat gray) match measured dialog buttons. GridMenu gap and tile radius follow the measured picker grids. PageHeader gains the measured shop `PageHeaderLogoBand` and `PageHeaderNoticeBand`.
+
 ## 0.11.1
 
 ### Patch Changes
