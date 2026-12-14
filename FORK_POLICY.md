@@ -143,7 +143,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `deef5d4`     | `fix/blooming-measured-audit-2` | Measured audit: CasualModal dark scrim/title, CasualButton size, NEW/dot size, tile label font | Permanent |
 | `37df518`     | `feat/blooming-home-sticker` | Add Home/Sticker custom piece + opt-in `stickerContent` layer on Home/Layout | Permanent |
 | `33da1dd`     | `fix/blooming-systemmodal-button-measured` | Measured SystemModal/Button/GridMenu/PageHeader sizing; add shop logo/notice bands | Permanent |
-| pending       | `chore/blooming-visual-regression` | Playground catalog visual-regression script + committed baselines (no package behavior change) | Permanent |
+| `d0fd4bc`     | `chore/blooming-visual-regression` | Playground catalog visual-regression script + committed baselines (no package behavior change) | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
