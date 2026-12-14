@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.8.0
+
+### Minor Changes
+
+- [#25](https://github.com/Suki-Suki-Club/link-like-ui/pull/25) [`995e329`](https://github.com/Suki-Suki-Club/link-like-ui/commit/995e329bd0e9239c2f67c0817e86d8cdc4385a76) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - Add an announcement variant to StatusHeader (announcement text replaces the Fan Lv. / name pill) and export LayoutRoundButton from Home/Layout for wallpaper overlay buttons such as settings gear.
+
 ## 0.7.0
 
 ### Minor Changes
