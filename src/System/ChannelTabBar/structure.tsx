@@ -68,7 +68,7 @@ export function ChannelAvatarButton({
 	return (
 		<ChannelTabBarButtonBase
 			className={cn(
-				"ll-interactive-filter relative grid h-11 w-12 shrink-0 cursor-pointer place-items-center self-center rounded-full p-0 focus-visible:outline-3 focus-visible:outline-ll-label",
+				"ll-interactive-filter relative grid h-11 w-11 shrink-0 cursor-pointer place-items-center self-center rounded-full p-0 focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}
@@ -84,7 +84,7 @@ export function ChannelNotificationDot({
 		<span
 			aria-hidden="true"
 			className={cn(
-				"absolute top-1 right-0 z-10 h-1.5 w-1.5 rounded-full bg-ll-notification ring-2 ring-ll-white",
+				"absolute top-0.5 right-0.5 z-10 h-[0.28rem] w-[0.28rem] rounded-full bg-ll-notification",
 				className,
 			)}
 			{...props}
