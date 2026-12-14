@@ -144,7 +144,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `37df518`     | `feat/blooming-home-sticker` | Add Home/Sticker custom piece + opt-in `stickerContent` layer on Home/Layout | Permanent |
 | `33da1dd`     | `fix/blooming-systemmodal-button-measured` | Measured SystemModal/Button/GridMenu/PageHeader sizing; add shop logo/notice bands | Permanent |
 | `d0fd4bc`     | `chore/blooming-visual-regression` | Playground catalog visual-regression script + committed baselines (no package behavior change) | Permanent |
-| pending       | `feat/blooming-quantity-stepper` | Add QuantityStepper + CostBubble traced from the skip-dialog frame | Permanent |
+| `9a0ca6d`     | `feat/blooming-quantity-stepper` | Add QuantityStepper + CostBubble traced from the skip-dialog frame | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
