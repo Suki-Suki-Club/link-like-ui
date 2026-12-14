@@ -10,6 +10,7 @@ import { BadgeCatalog } from "./system/BadgeCatalog";
 import { ButtonCatalog } from "./system/ButtonCatalog";
 import { CasualButtonCatalog } from "./system/CasualButtonCatalog";
 import { CasualModalCatalog } from "./system/CasualModalCatalog";
+import { ChannelTabBarCatalog } from "./system/ChannelTabBarCatalog";
 import { CardCatalog } from "./system/CardCatalog";
 import { FormCatalog } from "./system/FormCatalog";
 import { GridMenuCatalog } from "./system/GridMenuCatalog";
@@ -20,6 +21,8 @@ import { ModalTabCatalog } from "./system/ModalTabCatalog";
 import { PageHeaderCatalog } from "./system/PageHeaderCatalog";
 import { RadioCatalog } from "./system/RadioCatalog";
 import { SeparatorCatalog } from "./system/SeparatorCatalog";
+import { StatusHeaderCatalog } from "./system/StatusHeaderCatalog";
+import { StreamCardCatalog } from "./system/StreamCardCatalog";
 import { SliderCatalog } from "./system/SliderCatalog";
 import { SystemModalCatalog } from "./system/SystemModalCatalog";
 import { TabCatalog } from "./system/TabCatalog";
@@ -174,6 +177,27 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Toggle",
 		category: "System",
 		Page: ToggleCatalog,
+	},
+	{
+		slug: "status-header",
+		path: "/system/status-header",
+		title: "Status Header",
+		category: "System",
+		Page: StatusHeaderCatalog,
+	},
+	{
+		slug: "stream-card",
+		path: "/system/stream-card",
+		title: "Stream Card",
+		category: "System",
+		Page: StreamCardCatalog,
+	},
+	{
+		slug: "channel-tab-bar",
+		path: "/system/channel-tab-bar",
+		title: "Channel Tab Bar",
+		category: "System",
+		Page: ChannelTabBarCatalog,
 	},
 	{
 		slug: "layout",
