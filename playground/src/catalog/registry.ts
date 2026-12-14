@@ -15,12 +15,14 @@ import { CardCatalog } from "./system/CardCatalog";
 import { FormCatalog } from "./system/FormCatalog";
 import { GridMenuCatalog } from "./system/GridMenuCatalog";
 import { IconCatalog } from "./system/IconCatalog";
+import { IdolCardCatalog } from "./system/IdolCardCatalog";
 import { ListCatalog } from "./system/ListCatalog";
 import { LoadingCatalog } from "./system/LoadingCatalog";
 import { ModalTabCatalog } from "./system/ModalTabCatalog";
 import { PageHeaderCatalog } from "./system/PageHeaderCatalog";
 import { RadioCatalog } from "./system/RadioCatalog";
 import { SeparatorCatalog } from "./system/SeparatorCatalog";
+import { StageMenuButtonCatalog } from "./system/StageMenuButtonCatalog";
 import { StatusHeaderCatalog } from "./system/StatusHeaderCatalog";
 import { StreamCardCatalog } from "./system/StreamCardCatalog";
 import { SliderCatalog } from "./system/SliderCatalog";
@@ -198,6 +200,20 @@ export const CATALOG: readonly CatalogEntry[] = [
 		title: "Channel Tab Bar",
 		category: "System",
 		Page: ChannelTabBarCatalog,
+	},
+	{
+		slug: "stage-menu-button",
+		path: "/system/stage-menu-button",
+		title: "Stage Menu Button",
+		category: "System",
+		Page: StageMenuButtonCatalog,
+	},
+	{
+		slug: "idol-card",
+		path: "/system/idol-card",
+		title: "Idol Card",
+		category: "System",
+		Page: IdolCardCatalog,
 	},
 	{
 		slug: "layout",

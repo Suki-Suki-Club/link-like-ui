@@ -1,0 +1,113 @@
+import type { ComponentPropsWithoutRef } from "react";
+import { tv } from "tailwind-variants";
+import { cn } from "../../utils";
+import { IdolCardBase } from "./primitives";
+
+export type IdolCardRarity = "r" | "sr" | "ur" | "br" | "dr";
+
+const idolCardFrameVariants = tv({
+	base: "ll-font-ja relative block aspect-[5/7] w-full overflow-hidden rounded-[0.55rem] p-[3px] text-left shadow-[0_3px_10px_color-mix(in_srgb,var(--color-ll-gray)_28%,transparent)]",
+	variants: {
+		rarity: {
+			r: "bg-linear-to-b from-ll-disabled to-ll-badge-gray",
+			sr: "bg-linear-to-b from-ll-system-left to-ll-label",
+			ur: "bg-linear-to-b from-ll-casual-yellow to-ll-orange",
+			br: "bg-linear-to-b from-ll-pink to-ll-badge-accent",
+			dr: "bg-linear-to-b from-ll-stage-grade to-ll-system-right",
+		},
+	},
+	defaultVariants: { rarity: "ur" },
+});
+
+export interface IdolCardFrameProps
+	extends ComponentPropsWithoutRef<typeof IdolCardBase> {
+	rarity?: IdolCardRarity;
+}
+
+export function IdolCardFrame({
+	className,
+	rarity = "ur",
+	...props
+}: IdolCardFrameProps) {
+	return (
+		<IdolCardBase
+			className={cn(idolCardFrameVariants({ rarity }), className)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardArtwork({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"relative h-full w-full overflow-hidden rounded-[0.42rem] bg-ll-modal-content-gray",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardRarityBadge({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"span">) {
+	return (
+		<span
+			className={cn(
+				"absolute top-1.5 left-1.5 z-10 rounded-[0.3rem] bg-ll-gray/55 px-1.5 py-0.5 text-[0.62rem] leading-none font-extrabold tracking-[0.08em] text-ll-true-white italic",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardNamePlate({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"div">) {
+	return (
+		<div
+			className={cn(
+				"absolute right-0 bottom-0 left-0 z-10 bg-linear-to-t from-ll-gray/72 via-ll-gray/38 to-transparent px-2 pt-5 pb-1.5 text-ll-true-white",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardName({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"p">) {
+	return (
+		<p
+			className={cn(
+				"truncate text-[0.8rem] leading-tight font-bold [text-shadow:0_1px_2px_color-mix(in_srgb,var(--color-ll-gray)_60%,transparent)]",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+export function IdolCardMeta({
+	className,
+	...props
+}: ComponentPropsWithoutRef<"p">) {
+	return (
+		<p
+			className={cn(
+				"mt-0.5 flex items-center justify-between text-[0.62rem] leading-none font-semibold tabular-nums",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
