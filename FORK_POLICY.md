@@ -141,8 +141,8 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `789503d`     | `feat/blooming-stacked-clock-variant` | Add measured `clockVariant="stacked"` home clock (default unchanged) | Permanent |
 | `c7258b6`     | `fix/blooming-glass-and-channel-artwork` | Glass alpha 28%; ChannelTabBar circular artwork + measured dot | Permanent |
 | `deef5d4`     | `fix/blooming-measured-audit-2` | Measured audit: CasualModal dark scrim/title, CasualButton size, NEW/dot size, tile label font | Permanent |
-| pending       | `feat/blooming-home-sticker` | Add Home/Sticker custom piece + opt-in `stickerContent` layer on Home/Layout | Permanent |
-| pending       | `fix/blooming-systemmodal-button-measured` | Measured SystemModal/Button/GridMenu/PageHeader sizing; add shop logo/notice bands | Permanent |
+| `37df518`     | `feat/blooming-home-sticker` | Add Home/Sticker custom piece + opt-in `stickerContent` layer on Home/Layout | Permanent |
+| `33da1dd`     | `fix/blooming-systemmodal-button-measured` | Measured SystemModal/Button/GridMenu/PageHeader sizing; add shop logo/notice bands | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
