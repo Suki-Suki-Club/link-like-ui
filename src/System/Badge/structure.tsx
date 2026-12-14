@@ -3,7 +3,7 @@ import { tv } from "tailwind-variants";
 import { cn } from "../../utils";
 import { BadgeBase } from "./primitives";
 
-type BadgeVariant = "default" | "muted" | "accent" | "mutual";
+type BadgeVariant = "default" | "muted" | "accent" | "mutual" | "new";
 
 const badgeVariants = tv({
 	base: "inline-flex items-center justify-center rounded-sm px-2 py-0.5 text-[0.65rem] font-bold leading-none",
@@ -15,6 +15,7 @@ const badgeVariants = tv({
 			accent: "bg-ll-badge-accent text-ll-white",
 			mutual:
 				"border border-ll-mutual-text bg-ll-mutual-bg text-ll-mutual-text",
+			new: "rounded-full bg-ll-notification px-2.5 text-ll-white",
 		},
 	},
 	defaultVariants: {
