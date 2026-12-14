@@ -21,6 +21,20 @@ export function StatusHeaderCatalog() {
 					/>
 				</div>
 			</VariantBlock>
+			<VariantBlock
+				label="Announcement"
+				code={`<StatusHeader announcement="Sample announcement text" fanLevel="1252" name="Sample" currency="1,290" timeLabel="20:59" />`}
+			>
+				<div className="w-97.5 max-w-full border border-ll-disabled/30">
+					<StatusHeader
+						announcement="Sample announcement text"
+						currency="1,290"
+						fanLevel="1252"
+						name="Sample"
+						timeLabel="20:59"
+					/>
+				</div>
+			</VariantBlock>
 		</CatalogPage>
 	);
 }
