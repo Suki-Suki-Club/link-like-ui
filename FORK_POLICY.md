@@ -145,7 +145,7 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | `33da1dd`     | `fix/blooming-systemmodal-button-measured` | Measured SystemModal/Button/GridMenu/PageHeader sizing; add shop logo/notice bands | Permanent |
 | `d0fd4bc`     | `chore/blooming-visual-regression` | Playground catalog visual-regression script + committed baselines (no package behavior change) | Permanent |
 | `9a0ca6d`     | `feat/blooming-quantity-stepper` | Add QuantityStepper + CostBubble traced from the skip-dialog frame | Permanent |
-| pending       | `feat/blooming-formation-grid-stage-chrome` | Formation grid/FREE panel, StageChrome half pills, AreaSelectTicket traced from frames | Permanent |
+| `4d79d8c`     | `feat/blooming-formation-grid-stage-chrome` | Formation grid/FREE panel, StageChrome half pills, AreaSelectTicket traced from frames | Permanent |
 
 ## Permanent Fork Divergences (Packaging)
 
