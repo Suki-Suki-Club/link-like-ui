@@ -24,7 +24,7 @@ import {
 	homeMenuScrimInAnimationClass,
 	homeMenuScrimOutAnimationClass,
 } from "./animation";
-import { HomeLayoutHeader } from "./Header/content";
+import { HomeLayoutHeader, type LayoutClockVariant } from "./Header/content";
 import { formatLocalClock } from "./Header/helpers";
 import { useBatteryState } from "./Header/useBatteryState";
 import {
@@ -64,6 +64,7 @@ export interface LayoutProps {
 	menuColumns?: LayoutGridColumns;
 	menuTiles: LayoutTileDefinition[];
 	onBack?: () => void;
+	clockVariant?: LayoutClockVariant;
 	showClock?: boolean;
 	topBanners: LayoutBannerDefinition[];
 	rightContent?: ReactNode;
@@ -96,6 +97,7 @@ interface LayoutTileSubmenuDefinition {
 }
 
 export type LayoutVariant = "home";
+export type { LayoutClockVariant } from "./Header/content";
 export type {
 	LayoutBannerDefinition,
 	LayoutTileDefinition,
@@ -161,6 +163,7 @@ function toLayoutTileDefinitions(
 function HomeLayout({
 	centerContent,
 	children,
+	clockVariant,
 	customBackground,
 	defaultMenuOpen = false,
 	hasMenuNotification = false,
@@ -251,6 +254,7 @@ function HomeLayout({
 				battery={battery}
 				centerContent={centerContent}
 				clock={clock}
+				{...(clockVariant ? { clockVariant } : {})}
 				hideClock={showClock === false || children != null}
 				rightContent={rightContent}
 			/>

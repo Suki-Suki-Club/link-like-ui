@@ -6,6 +6,7 @@ export {
 	Layout,
 	type LayoutAction,
 	type LayoutBannerDefinition,
+	type LayoutClockVariant,
 	type LayoutCustomBackgroundProps,
 	type LayoutProps,
 	type LayoutTileDefinition,
