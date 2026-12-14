@@ -20,7 +20,7 @@ const casualModalOverlayClassName = tv({
 });
 
 const casualModalContentClassName = tv({
-	base: "fixed top-1/2 left-1/2 max-h-[84dvh] w-[calc(100vw-2.5rem)] -translate-x-1/2 -translate-y-1/2 origin-center drop-shadow-[0_3px_5px_color-mix(in_srgb,var(--color-ll-gray)_35%,transparent)] data-[state=open]:animate-[ll-system-modal-open_100ms_cubic-bezier(.93,.23,.71,.94)_both] data-[state=closed]:animate-[ll-system-modal-close_100ms_cubic-bezier(.93,.23,.71,.94)_both] focus-visible:outline-none",
+	base: "fixed top-1/2 left-1/2 max-h-[84dvh] w-[calc(100vw-2.5rem)] -translate-x-1/2 -translate-y-1/2 origin-center drop-shadow-[0_3px_5px_color-mix(in_srgb,var(--color-ll-gray)_35%,transparent)] data-[state=open]:animate-[ll-system-modal-open_100ms_cubic-bezier(.93,.23,.71,.94)_both] data-[state=closed]:animate-[ll-system-modal-close_100ms_cubic-bezier(.93,.23,.71,.94)_both] focus-visible:outline-3 focus-visible:outline-ll-label",
 	variants: {
 		width: {
 			sm: "max-w-87",

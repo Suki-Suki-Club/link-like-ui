@@ -76,6 +76,7 @@ export function PlayPointPill({
 						</span>
 					</div>
 					<PlayPointGaugeTrack
+						aria-label={label}
 						aria-valuemax={100}
 						aria-valuemin={0}
 						aria-valuenow={Math.round(percent)}
@@ -91,7 +92,11 @@ export function PlayPointPill({
 						</div>
 					) : null}
 				</div>
-				<PlayPointAddButton aria-label={addLabel} onClick={onAdd}>
+				<PlayPointAddButton
+					aria-label={addLabel}
+					disabled={!onAdd}
+					onClick={onAdd}
+				>
 					+
 				</PlayPointAddButton>
 			</HalfPillCore>

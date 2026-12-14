@@ -77,6 +77,7 @@ export function MeterPill({
 					<StatPillValue className="ml-auto">{value}</StatPillValue>
 				</div>
 				<MeterTrack
+					aria-label={label}
 					aria-valuemax={100}
 					aria-valuemin={0}
 					aria-valuenow={Math.round(percent)}
@@ -91,7 +92,11 @@ export function MeterPill({
 					</p>
 				) : null}
 			</div>
-			<StatPillAddButton aria-label={addLabel} onClick={onAdd}>
+			<StatPillAddButton
+				aria-label={addLabel}
+				disabled={!onAdd}
+				onClick={onAdd}
+			>
 				+
 			</StatPillAddButton>
 		</StatPillRoot>

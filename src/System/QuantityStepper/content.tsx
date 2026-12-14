@@ -107,11 +107,30 @@ export function QuantityStepper({
 				</QuantityStepperButton>
 			</QuantityStepperButtonPair>
 			<QuantityStepperValue
+				aria-disabled={disabled || undefined}
 				aria-label={ariaLabel}
 				aria-valuemax={max}
 				aria-valuemin={min}
 				aria-valuenow={value}
+				onKeyDown={(event) => {
+					if (disabled) return;
+					const next =
+						event.key === "ArrowUp" || event.key === "ArrowRight"
+							? clamp(value + step)
+							: event.key === "ArrowDown" || event.key === "ArrowLeft"
+								? clamp(value - step)
+								: event.key === "Home"
+									? min
+									: event.key === "End" && max !== undefined
+										? max
+										: undefined;
+					if (next !== undefined) {
+						event.preventDefault();
+						onValueChange?.(next);
+					}
+				}}
 				role="spinbutton"
+				tabIndex={disabled ? -1 : 0}
 			>
 				{value}
 			</QuantityStepperValue>

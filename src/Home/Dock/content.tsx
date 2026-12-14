@@ -66,12 +66,17 @@ export function HomeLayoutDock({
 				</LayoutDockButton>
 				<LayoutDockButton
 					aria-expanded={isMenuOpen}
-					aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+					aria-label={
+						isMenuOpen
+							? "Close menu"
+							: hasMenuNotification
+								? "Open menu (notification)"
+								: "Open menu"
+					}
 					onClick={onToggleMenu}
 				>
 					{hasMenuNotification ? (
 						<LayoutTileBadge
-							aria-label="通知あり"
 							className={cn(
 								"pointer-events-none absolute top-[0.62rem] right-6 h-4.5 w-4.5 transition-opacity duration-100 ease-out",
 								isMenuOpen ? "opacity-0" : "opacity-100",

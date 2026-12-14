@@ -77,7 +77,7 @@ export function LayoutRoundButton({
 	return (
 		<LayoutButtonBase
 			className={cn(
-				"pointer-events-auto grid h-8.5 w-8.5 place-items-center rounded-full border border-ll-disabled/18 bg-ll-white text-[0.68rem] font-semibold uppercase text-ll-label shadow-[0_2px_8px_color-mix(in_srgb,var(--color-ll-gray)_8%,transparent)]",
+				"pointer-events-auto grid h-8.5 w-8.5 place-items-center rounded-full border border-ll-disabled/18 bg-ll-white text-[0.68rem] font-semibold uppercase text-ll-label shadow-[0_2px_8px_color-mix(in_srgb,var(--color-ll-gray)_8%,transparent)] focus-visible:outline-3 focus-visible:outline-ll-label",
 				className,
 			)}
 			{...props}

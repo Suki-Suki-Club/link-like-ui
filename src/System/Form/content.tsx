@@ -1,4 +1,4 @@
-import type { ComponentPropsWithoutRef } from "react";
+import { type ComponentPropsWithoutRef, useId } from "react";
 import { cn } from "../../utils";
 import {
 	FormField,
@@ -26,20 +26,27 @@ export interface FormFieldLabelProps {
 }
 
 export function FormFieldLabel({
+	errorId,
 	errorText,
+	htmlFor,
 	label,
 	required = false,
 	requiredText = "必須項目",
-}: FormFieldLabelProps) {
+}: FormFieldLabelProps & {
+	errorId?: string | undefined;
+	htmlFor?: string | undefined;
+}) {
 	return (
 		<FormFieldHeader>
 			<FormFieldMeta>
-				<FormFieldLabelText>{label}</FormFieldLabelText>
+				<FormFieldLabelText htmlFor={htmlFor}>{label}</FormFieldLabelText>
 				{required ? (
 					<FormFieldRequiredText>{requiredText}</FormFieldRequiredText>
 				) : null}
 			</FormFieldMeta>
-			{errorText ? <FormFieldErrorText>{errorText}</FormFieldErrorText> : null}
+			{errorText ? (
+				<FormFieldErrorText id={errorId}>{errorText}</FormFieldErrorText>
+			) : null}
 		</FormFieldHeader>
 	);
 }
@@ -57,17 +64,34 @@ export function FormInputField({
 	required,
 	requiredText,
 	className,
+	id,
+	"aria-describedby": ariaDescribedBy,
+	"aria-invalid": ariaInvalid,
 	...props
 }: FormInputFieldProps) {
+	const generatedId = useId();
+	const fieldId = id ?? generatedId;
+	const errorId = errorText ? `${fieldId}-error` : undefined;
 	return (
 		<FormField className={fieldClassName}>
 			<FormFieldLabel
+				errorId={errorId}
 				errorText={errorText}
+				htmlFor={fieldId}
 				label={label}
 				required={required}
 				requiredText={requiredText}
 			/>
-			<FormInputPrimitive className={className} {...props} />
+			<FormInputPrimitive
+				aria-describedby={
+					[ariaDescribedBy, errorId].filter(Boolean).join(" ") || undefined
+				}
+				aria-invalid={ariaInvalid ?? (errorText ? true : undefined)}
+				className={className}
+				id={fieldId}
+				required={required}
+				{...props}
+			/>
 		</FormField>
 	);
 }
@@ -88,17 +112,34 @@ export function FormTextareaField({
 	required,
 	requiredText,
 	className,
+	id,
+	"aria-describedby": ariaDescribedBy,
+	"aria-invalid": ariaInvalid,
 	...props
 }: FormTextareaFieldProps) {
+	const generatedId = useId();
+	const fieldId = id ?? generatedId;
+	const errorId = errorText ? `${fieldId}-error` : undefined;
 	return (
 		<FormField className={fieldClassName}>
 			<FormFieldLabel
+				errorId={errorId}
 				errorText={errorText}
+				htmlFor={fieldId}
 				label={label}
 				required={required}
 				requiredText={requiredText}
 			/>
-			<FormTextareaPrimitive className={className} {...props} />
+			<FormTextareaPrimitive
+				aria-describedby={
+					[ariaDescribedBy, errorId].filter(Boolean).join(" ") || undefined
+				}
+				aria-invalid={ariaInvalid ?? (errorText ? true : undefined)}
+				className={className}
+				id={fieldId}
+				required={required}
+				{...props}
+			/>
 		</FormField>
 	);
 }
@@ -125,8 +166,14 @@ export function FormSelectField({
 	className,
 	value,
 	defaultValue,
+	id,
+	"aria-describedby": ariaDescribedBy,
+	"aria-invalid": ariaInvalid,
 	...props
 }: FormSelectFieldProps) {
+	const generatedId = useId();
+	const fieldId = id ?? generatedId;
+	const errorId = errorText ? `${fieldId}-error` : undefined;
 	const selectValue = typeof value === "string" ? value : undefined;
 	const hasPlaceholder = placeholder.length > 0;
 	const usesPlaceholderColor = hasPlaceholder && selectValue === "";
@@ -134,13 +181,21 @@ export function FormSelectField({
 	return (
 		<FormField className={fieldClassName}>
 			<FormFieldLabel
+				errorId={errorId}
 				errorText={errorText}
+				htmlFor={fieldId}
 				label={label}
 				required={required}
 				requiredText={requiredText}
 			/>
 			<div className="relative">
 				<FormSelectPrimitive
+					aria-describedby={
+						[ariaDescribedBy, errorId].filter(Boolean).join(" ") || undefined
+					}
+					aria-invalid={ariaInvalid ?? (errorText ? true : undefined)}
+					id={fieldId}
+					required={required}
 					className={cn(
 						usesPlaceholderColor ? "text-ll-disabled" : "text-ll-gray",
 						className,

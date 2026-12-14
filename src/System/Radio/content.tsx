@@ -1,4 +1,8 @@
-import type { ComponentPropsWithoutRef, HTMLAttributes } from "react";
+import {
+	type ComponentPropsWithoutRef,
+	type HTMLAttributes,
+	useId,
+} from "react";
 import { tv } from "tailwind-variants";
 import { cn } from "../../utils";
 import { RadioGroup, RadioItem } from "./structure";
@@ -25,6 +29,31 @@ export interface RadioFieldProps extends HTMLAttributes<HTMLDivElement> {
 	options: RadioOption[];
 }
 
+function RadioOptionRow({
+	option,
+	optionRowClassName,
+}: {
+	option: RadioOption;
+	optionRowClassName: string;
+}) {
+	const itemId = useId();
+	return (
+		<div
+			className={optionRowClassName}
+			data-disabled={option.disabled ? "true" : "false"}
+		>
+			<RadioItem id={itemId} value={option.value} disabled={option.disabled} />
+			<label
+				htmlFor={itemId}
+				className="cursor-pointer leading-none data-[disabled=true]:cursor-not-allowed"
+				data-disabled={option.disabled ? "true" : "false"}
+			>
+				{option.label}
+			</label>
+		</div>
+	);
+}
+
 export function RadioField({
 	className,
 	groupProps,
@@ -32,36 +61,27 @@ export function RadioField({
 	options,
 }: RadioFieldProps) {
 	const { label: labelClassName, optionRow, root } = radioFieldVariants();
+	const labelId = useId();
 
 	return (
 		<div className={cn(root(), className)}>
-			{label ? <p className={labelClassName()}>{label}</p> : null}
-			<RadioGroup {...groupProps}>
+			{label ? (
+				<p className={labelClassName()} id={labelId}>
+					{label}
+				</p>
+			) : null}
+			<RadioGroup
+				{...(label && !groupProps["aria-label"]
+					? { "aria-labelledby": labelId }
+					: {})}
+				{...groupProps}
+			>
 				{options.map((option) => (
-					<div
+					<RadioOptionRow
 						key={option.value}
-						className={optionRow()}
-						data-disabled={option.disabled ? "true" : "false"}
-					>
-						<RadioItem
-							value={option.value}
-							disabled={option.disabled}
-							aria-label={option.label}
-						/>
-						<button
-							type="button"
-							disabled={option.disabled}
-							className="cursor-pointer leading-none disabled:cursor-not-allowed"
-							onClick={(event) => {
-								const itemButton = event.currentTarget.previousElementSibling;
-								if (itemButton instanceof HTMLButtonElement) {
-									itemButton.click();
-								}
-							}}
-						>
-							{option.label}
-						</button>
-					</div>
+						option={option}
+						optionRowClassName={optionRow()}
+					/>
 				))}
 			</RadioGroup>
 		</div>
@@ -80,13 +100,17 @@ export function RadioFieldRow({
 	rowClassName,
 }: RadioFieldRowProps) {
 	const { label: labelClassName, row } = radioFieldVariants();
+	const labelId = useId();
 
 	return (
 		<div className={cn(row(), rowClassName)}>
-			<p className={labelClassName()}>{label}</p>
+			<p className={labelClassName()} id={labelId}>
+				{label}
+			</p>
 			<RadioField
 				className="space-y-0"
 				groupProps={{
+					...(groupProps["aria-label"] ? {} : { "aria-labelledby": labelId }),
 					...groupProps,
 					className: cn("gap-x-3", groupProps.className),
 				}}

@@ -9,7 +9,7 @@ import { cn } from "../../utils";
 import { FormInputBase, FormSelectBase, FormTextareaBase } from "./primitives";
 
 const formControlVariants = tv({
-	base: "ll-font-ja w-full rounded-[0.7rem] border border-ll-label bg-ll-white px-3 text-ll-gray outline-none placeholder:text-ll-disabled",
+	base: "ll-font-ja w-full rounded-[0.7rem] border border-ll-label bg-ll-white px-3 text-ll-gray outline-none placeholder:text-ll-disabled focus-visible:outline-3 focus-visible:outline-ll-label",
 	variants: {
 		kind: {
 			input: "h-[2.9rem] leading-none",
@@ -109,11 +109,14 @@ export function FormFieldMeta({
 
 export function FormFieldLabelText({
 	className,
+	htmlFor,
 	...props
-}: HTMLAttributes<HTMLSpanElement>) {
+}: HTMLAttributes<HTMLLabelElement> & { htmlFor?: string | undefined }) {
 	return (
-		<span
+		// biome-ignore lint/a11y/noLabelWithoutControl: htmlFor is supplied by FormFieldLabel
+		<label
 			className={cn("ll-font-ja font-bold text-ll-gray", className)}
+			htmlFor={htmlFor}
 			{...props}
 		/>
 	);

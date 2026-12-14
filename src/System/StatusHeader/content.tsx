@@ -105,11 +105,15 @@ export function StatusHeader({
 				) : (
 					<span className="h-4" aria-hidden="true" />
 				)}
-				<StatusHeaderRoundButton aria-label={helpLabel} onClick={onHelp}>
+				<StatusHeaderRoundButton
+					aria-label={helpLabel}
+					disabled={!onHelp}
+					onClick={onHelp}
+				>
 					?
 				</StatusHeaderRoundButton>
 			</StatusHeaderSide>
-			<StatusHeaderPill onClick={onProfile}>
+			<StatusHeaderPill disabled={!onProfile} onClick={onProfile}>
 				<StatusHeaderPillIcon>
 					{announcement ? <AnnouncementGlyph /> : <ProfileGlyph />}
 				</StatusHeaderPillIcon>
@@ -140,6 +144,7 @@ export function StatusHeader({
 				</StatusHeaderCurrency>
 				<StatusHeaderRoundButton
 					aria-label={addCurrencyLabel}
+					disabled={!onAddCurrency}
 					onClick={onAddCurrency}
 				>
 					+
