@@ -45,7 +45,9 @@
 		"preplay": "pnpm run generate:icons",
 		"pretypecheck": "pnpm run generate:icons",
 		"prepublishOnly": "pnpm run build",
-		"prepare": "lefthook install"
+		"prepare": "lefthook install",
+		"visual:check": "node scripts/visual-regression.mjs check",
+		"visual:update": "node scripts/visual-regression.mjs update"
 	},
 	"peerDependencies": {
 		"react": "^19.2.0",

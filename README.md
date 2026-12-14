@@ -84,3 +84,14 @@ pnpm run play
 ```bash
 pnpm run build
 ```
+
+- Visual regression check for the playground catalog (headless Chrome via
+  DevTools Protocol, no extra dependencies; set `CHROME_PATH` if Chrome is
+  not in a standard location). Baselines live in
+  `playground/visual-baseline/`; date and animations are frozen, so this is a
+  same-machine safety net rather than a cross-platform pixel contract:
+
+```bash
+pnpm run visual:check   # compare every catalog page, exit 1 on diff
+pnpm run visual:update  # rewrite baselines after an intended visual change
+```
