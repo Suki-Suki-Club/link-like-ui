@@ -36,6 +36,7 @@ export {
 	ListRoot,
 	ListRowDescription,
 	ListRowIcon,
+	ListRowMetaInline,
 	ListRowMetaPill,
 	ListRowTitle,
 } from "./structure";
