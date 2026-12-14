@@ -10,7 +10,7 @@ import { ListCardBase, ListItemsBase, ListRootBase } from "./primitives";
 const listWhiteCardClassName = "rounded-[0.6rem] bg-ll-white p-3";
 
 const listLabelVariants = tv({
-	base: "inline-flex min-w-16 items-center justify-center rounded-full px-3 py-0.5 text-[0.72rem] leading-none font-bold",
+	base: "inline-flex min-w-16 items-center justify-center gap-1 rounded-full px-3 py-0.5 text-[0.72rem] leading-none font-bold",
 	variants: {
 		tone: {
 			heading: "bg-ll-pink text-ll-white",
@@ -201,18 +201,26 @@ export function ListRowIcon({
 	);
 }
 
+const listRowTitleVariants = tv({
+	base: "ll-font-ja text-[0.84rem] leading-tight font-semibold text-ll-gray",
+	variants: {
+		// Consumer-driven extension: wrapping title for rows whose text
+		// must stay fully readable (e.g. tasks) instead of truncating.
+		wrap: {
+			true: "wrap-break-word whitespace-normal",
+			false: "truncate",
+		},
+	},
+	defaultVariants: { wrap: false },
+});
+
 export function ListRowTitle({
 	className,
+	wrap,
 	...props
-}: HTMLAttributes<HTMLHeadingElement>) {
+}: HTMLAttributes<HTMLHeadingElement> & { wrap?: boolean | undefined }) {
 	return (
-		<h3
-			className={cn(
-				"ll-font-ja truncate text-[0.84rem] leading-tight font-semibold text-ll-gray",
-				className,
-			)}
-			{...props}
-		/>
+		<h3 className={cn(listRowTitleVariants({ wrap }), className)} {...props} />
 	);
 }
 
@@ -239,6 +247,25 @@ export function ListRowMetaPill({
 		<span
 			className={cn(
 				"ll-font-ja inline-flex items-center gap-1.5 rounded-full bg-ll-tab-gray px-2 py-0.5 text-[0.66rem] leading-none text-ll-gray tabular-nums",
+				className,
+			)}
+			{...props}
+		/>
+	);
+}
+
+/**
+ * Consumer-driven extension: plain inline meta (no pill) shown in the
+ * row beside the title, e.g. a completed-at timestamp.
+ */
+export function ListRowMetaInline({
+	className,
+	...props
+}: HTMLAttributes<HTMLSpanElement>) {
+	return (
+		<span
+			className={cn(
+				"ll-font-ja text-[0.74rem] leading-none text-ll-gray",
 				className,
 			)}
 			{...props}

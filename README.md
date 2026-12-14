@@ -58,7 +58,9 @@ The playground (`pnpm run play`) catalogs every component with examples.
   (consumer-driven extensions on measured tokens, not traced originals),
   `System/Form`, `System/GridMenu`, `System/Icon`,
   `System/IdolCard` (with `IdolCardFormation`, formation grid / FREE panel),
-  `System/List` (with `ListRowCard` incl. secondary action slot,
+  `System/List` (with `ListRowCard` incl. secondary action slot with
+  icon/aria-label, wrapping title and inline meta options
+  (consumer-driven extensions),
   `ListExchangeRowCard`, `ListNoticeCard`,
   `ListEmptyState`, `ListBottomActionBar`),
   `System/Loading`, `System/ModalTab`, `System/PageHeader` (with shop

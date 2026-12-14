@@ -9,7 +9,7 @@ import {
 	ListRoot,
 	ListRowCard,
 } from "../../../../src/System/List";
-import { Checkbox } from "../../../../src/System/Checkbox";
+import { CheckboxField } from "../../../../src/System/Checkbox";
 import { CatalogPage } from "../kit/CatalogPage";
 import { VariantBlock } from "../kit/VariantBlock";
 
@@ -106,27 +106,63 @@ export function ListCatalog() {
 			</VariantBlock>
 
 			<VariantBlock
-				label="Row card with secondary action + leading checkbox (consumer extension)"
-				code={`<ListRowCard\n  leading={<Checkbox checked={done} onCheckedChange={setDone} />}\n  title="Sample task"\n  secondaryActionLabel="Delete"\n/>`}
+				label="Row card action icons/aria + wrapping title + inline meta (consumer extension)"
+				code={`<ListRowCard\n  density="compact"\n  titleWrap\n  title={<CheckboxField checked={done} onCheckedChange={setDone}>Sample task</CheckboxField>}\n  meta="9/17 20:15 done"\n  metaVariant="inline"\n  actionIcon={<TrashIcon />}\n  actionLabel="Delete"\n  actionAriaLabel="Delete Sample task"\n/>`}
 			>
 				<div className="w-97.5 max-w-full bg-ll-page-bg p-3">
 					<ListItems>
 						<ListRowCard
 							actionLabel="Open"
 							description="Sample row with two actions."
+							secondaryActionAriaLabel="Delete Sample link item"
+							secondaryActionIcon={
+								<svg
+									aria-hidden="true"
+									className="h-3.5 w-3.5"
+									fill="none"
+									stroke="currentColor"
+									strokeLinecap="round"
+									strokeWidth="1.8"
+									viewBox="0 0 24 24"
+								>
+									<path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m3 0-1 13a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1L6 7" />
+								</svg>
+							}
 							secondaryActionLabel="Delete"
 							title="Sample link item"
 						/>
 						<ListRowCard
-							leading={
-								<Checkbox
-									aria-label="Sample task done"
+							actionAriaLabel="Delete Sample task"
+							actionIcon={
+								<svg
+									aria-hidden="true"
+									className="h-3.5 w-3.5"
+									fill="none"
+									stroke="currentColor"
+									strokeLinecap="round"
+									strokeWidth="1.8"
+									viewBox="0 0 24 24"
+								>
+									<path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m3 0-1 13a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1L6 7" />
+								</svg>
+							}
+							actionLabel="Delete"
+							density="compact"
+							meta="9/17 20:15 done"
+							metaVariant="inline"
+							title={
+								<CheckboxField
+									aria-label="Mark Sample task as not done"
 									checked
 									onCheckedChange={() => undefined}
-								/>
+								>
+									<span className="line-through">
+										Sample task title that is long enough to wrap onto a
+										second line
+									</span>
+								</CheckboxField>
 							}
-							secondaryActionLabel="Delete"
-							title="Sample task title"
+							titleWrap
 						/>
 					</ListItems>
 				</div>

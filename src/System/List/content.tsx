@@ -18,6 +18,7 @@ import {
 	ListExchangeTitle,
 	ListRowDescription,
 	ListRowIcon,
+	ListRowMetaInline,
 	ListRowMetaPill,
 	ListRowTitle,
 } from "./structure";
@@ -81,17 +82,38 @@ export interface ListRowCardProps
 		ComponentPropsWithoutRef<typeof ListCard>,
 		"children" | "title"
 	> {
+	/** Accessible name for the primary action (consumer-driven extension). */
+	actionAriaLabel?: string;
+	/** Icon node rendered before the primary action label. */
+	actionIcon?: ReactNode;
 	actionLabel?: string;
 	description?: ReactNode;
+	/**
+	 * Row density: measured present-box spacing (default) or compact
+	 * p-3/gap-3 (consumer-driven extension, e.g. task rows).
+	 */
+	density?: "default" | "compact";
 	icon?: ReactNode;
 	/** Raw leading node (e.g. a Checkbox) instead of the circular icon. */
 	leading?: ReactNode;
 	meta?: string;
+	/**
+	 * Meta rendering: measured pill under the title (default) or plain
+	 * inline meta in the row beside the title (consumer-driven
+	 * extension, e.g. a completed-at timestamp).
+	 */
+	metaVariant?: "pill" | "inline";
 	onAction?: (() => void) | undefined;
 	/** Second action slot under the primary (consumer-driven extension). */
 	onSecondaryAction?: (() => void) | undefined;
+	/** Accessible name for the secondary action, e.g. per-row delete. */
+	secondaryActionAriaLabel?: string;
+	/** Icon node rendered before the secondary action label. */
+	secondaryActionIcon?: ReactNode;
 	secondaryActionLabel?: string;
 	title: ReactNode;
+	/** Wrap the title instead of truncating (consumer-driven extension). */
+	titleWrap?: boolean;
 }
 
 /**
@@ -100,46 +122,74 @@ export interface ListRowCardProps
  * optional secondary (outline) action under it.
  */
 export function ListRowCard({
+	actionAriaLabel,
+	actionIcon,
 	actionLabel,
 	className,
+	density = "default",
 	description,
 	icon,
 	leading,
 	meta,
+	metaVariant = "pill",
 	onAction,
 	onSecondaryAction,
+	secondaryActionAriaLabel,
+	secondaryActionIcon,
 	secondaryActionLabel,
 	title,
+	titleWrap,
 	...props
 }: ListRowCardProps) {
+	const hasAction = Boolean(actionLabel || actionIcon);
+	const hasSecondaryAction = Boolean(
+		secondaryActionLabel || secondaryActionIcon,
+	);
 	return (
-		<ListCard className={cn("p-3.5", className)} {...props}>
-			<div className="flex items-center gap-3.5">
+		<ListCard
+			className={cn(density === "compact" ? "p-3" : "p-3.5", className)}
+			{...props}
+		>
+			<div
+				className={cn(
+					"flex items-center",
+					density === "compact" ? "gap-3" : "gap-3.5",
+				)}
+			>
 				{leading}
 				{icon ? <ListRowIcon>{icon}</ListRowIcon> : null}
 				<div className="min-w-0 flex-1">
-					<ListRowTitle>{title}</ListRowTitle>
+					<ListRowTitle wrap={titleWrap}>{title}</ListRowTitle>
 					{description ? (
 						<>
 							<Separator className="my-1.5" />
 							<ListRowDescription>{description}</ListRowDescription>
 						</>
 					) : null}
-					{meta ? (
+					{meta && metaVariant === "pill" ? (
 						<div className="mt-1.5">
 							<ListRowMetaPill>{meta}</ListRowMetaPill>
 						</div>
 					) : null}
 				</div>
-				{actionLabel || secondaryActionLabel ? (
+				{meta && metaVariant === "inline" ? (
+					<ListRowMetaInline className="shrink-0">{meta}</ListRowMetaInline>
+				) : null}
+				{hasAction || hasSecondaryAction ? (
 					<div className="flex shrink-0 flex-col items-stretch gap-1.5">
-						{actionLabel ? (
-							<ListActionButton onClick={onAction}>
+						{hasAction ? (
+							<ListActionButton aria-label={actionAriaLabel} onClick={onAction}>
+								{actionIcon}
 								{actionLabel}
 							</ListActionButton>
 						) : null}
-						{secondaryActionLabel ? (
-							<ListActionButton tone="secondary" onClick={onSecondaryAction}>
+						{hasSecondaryAction ? (
+							<ListActionButton
+								aria-label={secondaryActionAriaLabel}
+								tone="secondary"
+								onClick={onSecondaryAction}
+							>
+								{secondaryActionIcon}
 								{secondaryActionLabel}
 							</ListActionButton>
 						) : null}
