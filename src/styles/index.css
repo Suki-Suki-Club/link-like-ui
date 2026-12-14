@@ -67,6 +67,14 @@
 	--color-ll-casual-title: #5e97b0;
 	--color-ll-casual-dash: #9e9ea0;
 	--color-ll-casual-ink: #0a0a0a;
+	--color-ll-live: #ff6654;
+	--color-ll-notification: #fe5839;
+	--color-ll-stage-quest: #ef5f99;
+	--color-ll-stage-daily: #ef9460;
+	--color-ll-stage-grade: #aa5fed;
+	--color-ll-stage-learning: #68c8ee;
+	--color-ll-stage-dream: #74c577;
+	--color-ll-stage-grand-prix: #6097ed;
 }
 
 @media not all and (min-width: 40rem) {
