@@ -4,7 +4,7 @@
 	"sideEffects": [
 		"**/*.css"
 	],
-	"version": "0.18.2",
+	"version": "0.19.0",
 	"description": "A certain UI library that looks like Link-Like-OS.",
 	"license": "MIT",
 	"repository": {
