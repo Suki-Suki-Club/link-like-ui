@@ -28,36 +28,58 @@ export function IdolCardCatalog() {
 	return (
 		<CatalogPage
 			title="Idol Card"
-			description="Portrait idol card frame with rarity-colored border, rarity badge, and name plate over the artwork."
+			description="Portrait idol card with measured rarity frame chrome: dark band and pale inner line (UR), gold line (SR), flat gray band (R), frameless BR/DR, AP number, type icon and style label."
 		>
 			<VariantBlock
 				label="Rarities"
-				code={`import { IdolCard } from "@suki-suki-club/link-like-ui/System/IdolCard";\n\n<IdolCard\n  artworkSrc={src}\n  artworkAlt=""\n  name="Sample Card"\n  rarity="ur"\n  subLabel="Sample unit"\n  levelLabel="Lv. 100"\n/>`}
+				code={`import { IdolCard } from "@suki-suki-club/link-like-ui/System/IdolCard";\n\n<IdolCard\n  artworkSrc={src}\n  artworkAlt=""\n  name="Sample Card"\n  rarity="ur"\n  subLabel="Sample unit"\n  levelLabel=""\n/>`}
 			>
-				<div className="grid w-97.5 max-w-full grid-cols-3 gap-3 bg-ll-white p-3">
+				<div className="grid w-97.5 max-w-full grid-cols-5 gap-3 bg-ll-white p-3">
 					<IdolCard
 						artworkAlt=""
 						artworkSrc={artwork("#65defc", "#938aff")}
-						levelLabel="Lv. 80"
-						name="Sample Card A"
+						levelLabel=""
+						apLabel="8"
+						name=""
+						styleLabel="STYLE A"
 						rarity="sr"
-						subLabel="Unit A"
+						subLabel=""
 					/>
 					<IdolCard
 						artworkAlt=""
 						artworkSrc={artwork("#efc94a", "#ee8543")}
-						levelLabel="Lv. 100"
-						name="Sample Card B"
+						levelLabel=""
+						apLabel="12"
+						name=""
+						styleLabel="STYLE B"
 						rarity="ur"
-						subLabel="Unit B"
+						subLabel=""
 					/>
 					<IdolCard
 						artworkAlt=""
 						artworkSrc={artwork("#ff86c8", "#aa5fed")}
-						levelLabel="Lv. 100"
-						name="Sample Card C"
+						levelLabel=""
+						apLabel="3"
+						name=""
+						styleLabel="STYLE C"
 						rarity="dr"
-						subLabel="Unit C"
+						subLabel=""
+					/>
+					<IdolCard
+						apLabel="2"
+						artworkAlt=""
+						artworkSrc={artwork("#f4f4f4", "#cfdde7")}
+						name=""
+						rarity="r"
+						styleLabel="STYLE D"
+					/>
+					<IdolCard
+						apLabel="3"
+						artworkAlt=""
+						artworkSrc={artwork("#3a3230", "#b18a43")}
+						name=""
+						rarity="br"
+						styleLabel="STYLE E"
 					/>
 				</div>
 			</VariantBlock>

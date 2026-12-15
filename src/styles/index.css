@@ -127,6 +127,11 @@
 	--color-ll-list-bottom-light: #f1f1f1;
 	--color-ll-list-bottom-disabled: #919fa9;
 	--color-ll-list-note-pink: #f78ec5;
+	--color-ll-card-line-ur: #b4dff8;
+	--color-ll-card-line-ur-top: #ddcbff;
+	--color-ll-card-line-sr: #f9dc95;
+	--color-ll-card-frame-r: #575757;
+	--color-ll-card-frame-r-edge: #6e6e6e;
 }
 
 @media not all and (min-width: 40rem) {

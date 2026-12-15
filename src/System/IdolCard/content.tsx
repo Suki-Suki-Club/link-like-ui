@@ -1,6 +1,7 @@
 import type { MouseEventHandler, ReactNode } from "react";
 import { IdolCardButtonBase } from "./primitives";
 import {
+	IdolCardApLabel,
 	IdolCardArtwork,
 	IdolCardFormationApLabel,
 	IdolCardFormationEmptySlot,
@@ -14,9 +15,14 @@ import {
 	IdolCardNamePlate,
 	type IdolCardRarity,
 	IdolCardRarityBadge,
+	IdolCardStyleLabel,
+	IdolCardTypeIcon,
 } from "./structure";
 
 export interface IdolCardProps {
+	/** AP cost shown top-left, as on the original card thumbnail. */
+	apColor?: string;
+	apLabel?: string;
 	artworkAlt: string;
 	artworkSrc: string;
 	children?: ReactNode;
@@ -25,11 +31,16 @@ export interface IdolCardProps {
 	name: string;
 	onClick?: MouseEventHandler<HTMLButtonElement>;
 	rarity?: IdolCardRarity;
+	/** Explicit badge text; omitted by default (original has none). */
 	rarityLabel?: string;
+	styleLabel?: string;
 	subLabel?: string;
+	typeIcon?: ReactNode;
 }
 
 export function IdolCard({
+	apColor,
+	apLabel,
 	artworkAlt,
 	artworkSrc,
 	children,
@@ -39,7 +50,9 @@ export function IdolCard({
 	onClick,
 	rarity = "ur",
 	rarityLabel,
+	styleLabel,
 	subLabel,
+	typeIcon,
 }: IdolCardProps) {
 	const frame = (
 		<IdolCardFrame rarity={rarity}>
@@ -49,19 +62,28 @@ export function IdolCard({
 					className="block h-full w-full object-cover"
 					src={artworkSrc}
 				/>
-				<IdolCardRarityBadge>
-					{rarityLabel ?? rarity.toUpperCase()}
-				</IdolCardRarityBadge>
+				{rarityLabel ? (
+					<IdolCardRarityBadge>{rarityLabel}</IdolCardRarityBadge>
+				) : null}
+				{apLabel ? (
+					<IdolCardApLabel color={apColor}>{apLabel}</IdolCardApLabel>
+				) : null}
+				{typeIcon ? <IdolCardTypeIcon>{typeIcon}</IdolCardTypeIcon> : null}
 				{children}
-				<IdolCardNamePlate>
-					<IdolCardName>{name}</IdolCardName>
-					{subLabel || levelLabel ? (
-						<IdolCardMeta>
-							<span>{subLabel}</span>
-							<span>{levelLabel}</span>
-						</IdolCardMeta>
-					) : null}
-				</IdolCardNamePlate>
+				{styleLabel ? (
+					<IdolCardStyleLabel>{styleLabel}</IdolCardStyleLabel>
+				) : null}
+				{name || subLabel || levelLabel ? (
+					<IdolCardNamePlate>
+						<IdolCardName>{name}</IdolCardName>
+						{subLabel || levelLabel ? (
+							<IdolCardMeta>
+								<span>{subLabel}</span>
+								<span>{levelLabel}</span>
+							</IdolCardMeta>
+						) : null}
+					</IdolCardNamePlate>
+				) : null}
 			</IdolCardArtwork>
 		</IdolCardFrame>
 	);
