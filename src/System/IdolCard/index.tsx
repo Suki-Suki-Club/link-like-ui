@@ -8,6 +8,7 @@ export {
 	type IdolCardProps,
 } from "./content";
 export {
+	IdolCardApLabel,
 	IdolCardArtwork,
 	IdolCardFormationApLabel,
 	IdolCardFormationEmptySlot,
@@ -24,4 +25,6 @@ export {
 	IdolCardNamePlate,
 	type IdolCardRarity,
 	IdolCardRarityBadge,
+	IdolCardStyleLabel,
+	IdolCardTypeIcon,
 } from "./structure";

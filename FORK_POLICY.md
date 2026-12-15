@@ -154,6 +154,8 @@ If a `blooming-*` patch breaks due to upstream changes, fix it in a separate `fi
 | 33638d2 | `chore/blooming-readme-exports` | README: note composed/primitive sub-exports per module (docs only) | Permanent |
 | `b4fd2d7` | `fix/blooming-a11y-quality-audit` | A11y/packaging audit fixes: form label association, spinbutton keyboard, radio labels, dead-button disabling, sheet inert, focus-visible, sideEffects | Permanent |
 
+| pending | `fix/blooming-idol-card-rarity-frame` | IdolCard rarity frame chrome measured from Gamerch card thumbnails (UR/SR inner line, R gray band, BR/DR frameless); AP/type/style props; badge opt-in | Permanent |
+
 ## Permanent Fork Divergences (Packaging)
 
 The following files intentionally diverge from upstream to support GitHub
