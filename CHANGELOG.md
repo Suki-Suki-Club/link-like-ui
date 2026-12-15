@@ -1,5 +1,11 @@
 # @suki-suki-club/link-like-ui
 
+## 0.19.0
+
+### Minor Changes
+
+- [#71](https://github.com/Suki-Suki-Club/link-like-ui/pull/71) [`d28b0a3`](https://github.com/Suki-Suki-Club/link-like-ui/commit/d28b0a33bc5bdf018dac52996fff24ed4f69df9e) Thanks [@kakeru-ikeda](https://github.com/kakeru-ikeda)! - IdolCard rarity frame chrome now matches measured original card thumbnails: UR/SR dark band with pale-cyan/gold inner line and corner dots, R flat gray band, BR/DR frameless, 8/11 aspect. The rarity text badge no longer renders by default (pass `rarityLabel` to show it); new `apLabel`/`apColor`/`typeIcon`/`styleLabel` props render the original AP number, type icon and style label.
+
 ## 0.18.2
 
 ### Patch Changes
